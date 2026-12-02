@@ -1,0 +1,27 @@
+Brewster Angle
+
+Sudut Brewster terjadi ketika cahaya yang terpolarisasi secara paralel terhadap bidang datang mengenai permukaan antarmuka dielektrik tanpa mengalami pantulan, sehingga cahaya pantul terpolarisasi sempurna secara tegak lurus. Berdasarkan hukum Snell, n1 sin θ1 = n2 sin θ2. Pada kondisi Brewster, cahaya pantul dan cahaya bias membentuk sudut 90 derajat, yang berarti θ2 = 90 - θ1. Dengan mensubstitusikan nilai ini ke dalam hukum Snell, didapat n1 sin θ1 = n2 sin(90 - θ1), yang menyederhanakan menjadi n1 sin θ1 = n2 cos θ1. Dengan mengatur ulang persamaan menjadi sin θ1 / cos θ1 = n2 / n1, maka diperoleh tan θ1 = n2 / n1, sehingga θ1 = θB = arctan(n2/n1).
+
+Critical Angle
+
+Sudut kritis adalah sudut datang minimum yang menghasilkan pemantulan internal total ketika cahaya merambat dari medium dengan indeks bias lebih tinggi ke medium dengan indeks bias lebih rendah. Pada kondisi ini, sudut bias θ2 mencapai tepat 90 derajat sehingga cahaya merambat sepanjang permukaan antarmuka. Dengan menggunakan hukum Snell n1 sin θC = n2 sin 90, dan karena sin 90 bernilai 1, maka persamaannya menjadi n1 sin θC = n2. Dengan membagi kedua sisi dengan n1, didapat sin θC = n2/n1, yang menghasilkan pembuktian θC = arcsin(n2/n1).
+\newpage
+
+Wire Grid Polarizer
+
+Wire grid polarizer adalah perangkat optik canggih yang dirancang untuk mengontrol status polarisasi cahaya secara selektif dengan memanfaatkan struktur fisik berskala mikro. Perangkat ini terdiri dari deretan kabel logam yang sangat halus dan dipasang secara sejajar di atas substrat transparan. Jarak antar kabel ini dibuat jauh lebih kecil daripada panjang gelombang cahaya yang akan diproses, yang memungkinkan struktur ini bertindak sebagai medium anisotropik yang sangat efektif untuk memfilter cahaya berdasarkan orientasi medan listriknya.
+
+Mekanisme kerja perangkat ini sangat bergantung pada interaksi antara medan listrik gelombang cahaya dan elektron bebas di dalam kabel logam. Komponen cahaya dengan medan listrik yang sejajar dengan arah kabel akan menginduksi arus elektron bolak-balik di sepanjang logam, yang mengakibatkan energi cahaya tersebut diserap atau dipantulkan kembali ke sumbernya. Sebaliknya, komponen medan listrik yang tegak lurus terhadap arah kabel tidak dapat menginduksi arus yang signifikan karena terbatasnya dimensi lebar kabel, sehingga cahaya tersebut dapat melintas melalui celah-celah antar kabel tanpa hambatan berarti.
+
+Keunggulan utama dari wire grid polarizer dibandingkan dengan jenis polarizer tradisional lainnya adalah kemampuannya untuk beroperasi di rentang spektrum yang sangat luas, mulai dari inframerah jauh hingga spektrum tampak. Karena strukturnya yang sangat tahan panas dan stabil secara mekanis, perangkat ini sering digunakan dalam aplikasi spektrum inframerah, seperti pada spektroskopi FTIR atau dalam teleskop ruang angkasa untuk mengamati emisi termal. Selain itu, ukuran fisiknya yang kompak menjadikannya solusi ideal untuk integrasi dalam sistem optik mikro yang memiliki ruang terbatas.
+
+\newpage
+
+Polarimeter
+
+Polarimeter adalah instrumen optik yang dirancang untuk mengukur rotasi bidang polarisasi cahaya saat melewati zat yang bersifat optik aktif, seperti larutan gula atau senyawa organik kiral. Prinsip kerjanya didasarkan pada interaksi molekul kiral dengan gelombang cahaya yang terpolarisasi linier. Ketika cahaya terpolarisasi melewati larutan tersebut, bidang polarisasinya akan terputar oleh sudut tertentu, yang besarnya bergantung pada konsentrasi zat, panjang lintasan optik, dan sifat intrinsik molekul itu sendiri.
+
+Instrumen ini terdiri dari beberapa komponen utama, yaitu sumber cahaya, polarizer tetap, tabung sampel, dan analisator yang dapat diputar. Cahaya dari sumber melewati polarizer untuk menghasilkan cahaya terpolarisasi linier. Setelah melewati sampel di dalam tabung, cahaya tersebut akan mengalami perputaran bidang polarisasi. Analisator kemudian diputar hingga intensitas cahaya mencapai titik minimum atau intensitas tertentu yang terdeteksi oleh sensor, sehingga sudut perputaran dapat ditentukan dengan presisi tinggi melalui skala derajat atau detektor fotoelektrik.
+
+Dalam industri kimia dan farmasi, polarimeter memegang peranan vital dalam kontrol kualitas dan analisis konsentrasi. Sebagai contoh, alat ini digunakan untuk menentukan kemurnian gula dalam larutan (sering disebut sebagai sakarimeter) atau untuk memverifikasi konsentrasi obat-obatan yang mengandung senyawa aktif optik. Dengan mengukur sudut rotasi spesifik, ilmuwan dapat mengidentifikasi komposisi kiral suatu zat tanpa merusak sampel, menjadikannya metode analisis non-destruktif yang sangat efisien dan sangat diandalkan.
+Secara matematis, hubungan rotasi optik didefinisikan oleh hukum Biot, di mana sudut rotasi sebanding dengan produk konsentrasi larutan, panjang tabung, dan rotasi spesifik zat tersebut. Keakuratan pengukuran polarimeter bergantung pada stabilitas sumber cahaya, kejernihan sampel dari partikel pengganggu, dan presisi mekanisme pemutaran analisator.
