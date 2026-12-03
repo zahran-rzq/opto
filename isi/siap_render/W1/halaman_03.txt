@@ -1,0 +1,7 @@
+[CENTER] Polarimeter
+
+[JUSTIFY] Polarimeter adalah instrumen optik yang dirancang untuk mengukur rotasi bidang polarisasi cahaya saat melewati zat yang bersifat optik aktif, seperti larutan gula atau senyawa organik kiral. Prinsip kerjanya didasarkan pada interaksi molekul kiral dengan gelombang cahaya yang terpolarisasi linier.
+
+[JUSTIFY] Instrumen ini terdiri dari sumber cahaya, polarizer tetap, tabung sampel, dan analisator yang dapat diputar. Setelah cahaya terpolarisasi melewati sampel, analisator diputar hingga intensitas mencapai titik tertentu. Perubahan posisi analisator digunakan untuk menentukan sudut rotasi bidang polarisasi.
+
+[JUSTIFY] Dalam industri kimia dan farmasi, polarimeter memegang peranan vital dalam kontrol kualitas dan analisis konsentrasi. Secara matematis, hubungan rotasi optik didefinisikan oleh hukum Biot, di mana sudut rotasi sebanding dengan produk konsentrasi larutan, panjang tabung, dan rotasi spesifik zat tersebut. Keakuratan pengukuran polarimeter bergantung pada stabilitas sumber cahaya, kejernihan sampel dari partikel pengganggu, dan presisi mekanisme pemutaran analisator.

@@ -1,0 +1,7 @@
+[CENTER] Prism Monochromator
+
+[JUSTIFY] Monokromator prisma memanfaatkan indeks bias material yang bergantung pada panjang gelombang lambda. Saat cahaya polikromatik melewati prisma, setiap panjang gelombang dibelokkan dengan sudut berbeda sehingga warna-warnanya terpisah. Dispersi sudut dinyatakan sebagai turunan sudut deviasi delta terhadap lambda.
+
+[JUSTIFY] Dispersi sudut ini bersifat nonlinier, yang merupakan karakteristik signifikan dari sistem berbasis prisma. Desain mekanis harus memperhitungkan nonlinieritas ini saat mengkalibrasi rotasi prisma atau posisi celah keluar untuk memilih panjang gelombang tertentu.
+
+[JUSTIFY] Salah satu keunggulan utama monokromator prisma adalah efisiensi optiknya yang tinggi dan tidak adanya tumpang tindih orde difraksi. Ini menghilangkan risiko cahaya liar dari orde sekunder yang mencemari sinyal keluaran. Akibatnya, monokromator prisma sangat berguna dalam aplikasi yang memerlukan rasio signal-to-noise yang tinggi di berbagai panjang gelombang tanpa memerlukan filter penyortir orde yang kompleks.

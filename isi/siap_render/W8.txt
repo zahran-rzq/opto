@@ -1,0 +1,25 @@
+[CENTER] Vacuum Photodiode dan Photocathode
+
+[JUSTIFY] Vacuum photodiode adalah detektor berbasis efek fotolistrik yang memiliki photocathode dan anoda di dalam tabung vakum. Foton yang mengenai katoda melepaskan elektron, kemudian beda potensial menariknya ke anoda sehingga timbul arus listrik yang sebanding dengan intensitas cahaya. Susunan elektroda tersebut menghasilkan respons yang cepat dan linear.
+
+[JUSTIFY] Karena menggunakan ruang hampa, vacuum photodiode memiliki kecepatan respons yang sangat tinggi, sering kali mencapai skala nanodetik atau bahkan pikodetik. Hal ini menjadikannya detektor ideal untuk mendeteksi pulsa cahaya yang sangat singkat dan cepat. Selain itu, perangkat ini tidak memiliki dark current (arus bocor) yang signifikan seperti pada detektor semikonduktor, sehingga memberikan rasio signal-to-noise yang sangat baik terutama untuk mendeteksi tingkat cahaya yang sangat rendah atau emisi foton tunggal.
+
+[JUSTIFY] Dalam implementasi modern, prinsip vacuum photodiode telah dikembangkan menjadi perangkat yang lebih canggih seperti photomultiplier tube (PMT).
+[CENTER] Aplikasi Photocathode
+
+[JUSTIFY] Aplikasi photocathode bergantung pada kemampuannya mengubah foton menjadi aliran elektron. Pada image intensifier untuk visi malam, elektron dari photocathode diperkuat oleh microchannel plate lalu mengenai layar fosfor untuk membentuk citra yang terang.
+
+[JUSTIFY] Selain teknologi visi malam (night vision), photocathode digunakan dalam Streak Cameras. Hasilnya adalah jejak waktu pada layar yang memungkinkan peneliti untuk melihat evolusi fenomena ultra-cepat, seperti pulsa laser atau reaksi kimia molekuler.
+
+[JUSTIFY] Dalam instrumen ilmiah, photocathode juga dipakai pada detektor foton dan kamera berkecepatan tinggi. Pemilihan material katoda menentukan rentang spektrum yang dapat dideteksi, sedangkan kualitas vakum menjaga emisi elektron tetap stabil selama pengukuran.
+
+[CENTER] Tempat gambar skema image intensifier berbasis photocathode. Catatan: harus ada gambar alur foton menjadi elektron, penguatan pada microchannel plate, dan pembentukan citra pada layar fosfor.
+[CENTER] UV Tron
+
+[JUSTIFY] UV Tron adalah sensor nyala api yang menggunakan pelepasan gas untuk mendeteksi radiasi ultraviolet. Radiasi UV sekitar 185 hingga 260 nm melepaskan elektron dari katoda dan memicu ionisasi gas sehingga dihasilkan pulsa arus listrik.
+
+[JUSTIFY] Kelebihan utama UV Tron adalah sifatnya yang solar-blind, artinya sensor ini tidak merespons cahaya tampak atau radiasi inframerah dari matahari atau lampu ruangan. Hal ini membuat UV Tron sangat andal dalam mendeteksi nyala api di lingkungan yang terang tanpa takut terjadi alarm palsu (false alarm).
+
+[JUSTIFY] Aplikasi UV Tron sangat krusial dalam sistem pemantauan pembakaran pada boiler industri besar, turbin gas, dan sistem pemanas pabrik.
+
+[JUSTIFY] Dalam perancangan sistem, posisi sensor harus mengarah ke area nyala tanpa terhalang debu atau uap. Pengujian berkala juga diperlukan untuk memastikan rangkaian penghitung pulsa dan alarm bekerja dengan baik.

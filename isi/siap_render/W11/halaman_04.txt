@@ -1,0 +1,7 @@
+[CENTER] Optical Switch Array
+
+[JUSTIFY] Optical Switch Array adalah komponen fotonik yang memungkinkan pengalihan jalur sinyal cahaya secara dinamis antar port input dan output dalam jaringan optik. Perangkat ini berfungsi layaknya sakelar elektrik, namun bekerja sepenuhnya di ranah optik tanpa perlu mengubah sinyal cahaya menjadi sinyal elektrik terlebih dahulu.
+
+[JUSTIFY] Keuntungan utama dari pengalihan berbasis optik adalah transparansi terhadap protokol dan laju data. Hal ini secara signifikan mengurangi kompleksitas perangkat keras dan konsumsi daya sistem, menjadikannya solusi ideal untuk manajemen jaringan reconfigurable optical add-drop multiplexer (ROADM) yang mendukung fleksibilitas topologi jaringan modern.
+
+[JUSTIFY] Penggunaan switch array sangat krusial dalam pusat data (data center) berskala besar dan jaringan backbone yang memerlukan redundansi tinggi. Seiring dengan tren Software Defined Networking (SDN), kontrol optik yang presisi ini memungkinkan otomatisasi penuh dalam manajemen konektivitas global, mempercepat evolusi menuju jaringan yang lebih tangguh, efisien, dan cerdas.

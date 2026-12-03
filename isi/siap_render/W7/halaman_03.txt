@@ -1,0 +1,9 @@
+[CENTER] Aplikasi Laser di bidang Pertanian
+
+[JUSTIFY] Dalam pertanian, teknologi laser mendukung pemantauan dan penanganan tanaman secara presisi. Sistem laser weeding menggunakan sensor optik untuk mengenali gulma dan mematikan titik tumbuhnya dengan pulsa laser sehingga penggunaan herbisida dapat dikurangi. Pulsa dapat diarahkan hanya ke gulma tanpa mengenai tanaman utama di sekitarnya. Akurasi pengenalan objek sangat menentukan keberhasilan proses ini.
+
+[JUSTIFY] Teknologi spektroskopi laser juga digunakan untuk analisis komposisi nutrisi dan tingkat kematangan buah atau biji-bijian secara nondestruktif.
+
+[JUSTIFY] Lebih jauh lagi, aplikasi laser merambah ke bidang pascapanen, seperti penggunaan laser untuk klasifikasi otomatis buah berdasarkan ukuran, warna, dan kualitas internal (seperti deteksi cacat atau kemanisan).
+
+[JUSTIFY] Penerapan teknologi ini memerlukan data lapangan dan kalibrasi yang baik agar hasil deteksi tidak keliru.

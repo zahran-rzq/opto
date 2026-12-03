@@ -1,0 +1,9 @@
+[CENTER] Aplikasi Laser di bidang Industri
+
+[JUSTIFY] Dalam industri, laser CO2 dan fiber laser digunakan untuk memotong logam, kayu, serta plastik dengan cepat dan presisi. Karena prosesnya tidak memberi tekanan fisik pada benda kerja, distorsi mekanis dan keausan alat dapat dikurangi. Hasil proses yang konsisten juga mendukung produksi massal dengan kendali komputer. Fokus dan kecepatan menentukan mutu hasil akhir.
+
+[JUSTIFY] Selain pemotongan, teknik laser welding (pengelasan) dan laser cladding memungkinkan penyambungan material dengan kekuatan struktural yang unggul dan zona terpengaruh panas yang sangat sempit.
+
+[JUSTIFY] Keuntungan tambahan dari aplikasi laser di industri adalah pengurangan biaya perawatan alat, karena laser tidak mengalami keausan fisik seperti mata bor atau pisau potong.
+
+[JUSTIFY] Dalam penerapannya, keselamatan kerja tetap menjadi prioritas melalui pelindung berkas, interlock, dan pengendalian asap hasil proses.

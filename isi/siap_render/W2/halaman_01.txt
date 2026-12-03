@@ -1,0 +1,7 @@
+[CENTER] Discrete dan Continuous Spectrum Light Source
+
+[JUSTIFY] Sumber cahaya spektrum diskret memancarkan energi pada panjang gelombang spesifik yang terkuantisasi, sesuai dengan transisi elektronik antar tingkat energi diskret di dalam atom atau molekul. Contoh praktis yang umum meliputi lampu lucutan gas, seperti lampu merkuri atau natrium, di mana eksitasi gas menyebabkan emisi foton pada frekuensi yang sangat presisi. Laser juga berfungsi sebagai sumber diskret, meskipun memberikan manfaat tambahan berupa koherensi, monokromatisitas, dan intensitas tinggi dalam lebar pita spektrum yang sangat sempit tersebut.
+
+[JUSTIFY] Sumber cahaya spektrum kontinu menghasilkan radiasi di seluruh rentang panjang gelombang yang luas dan tidak terputus, bukan pada frekuensi yang terisolasi. Saat suhu sumber meningkat, intensitas puncak bergeser ke panjang gelombang yang lebih pendek dan total keluaran daya meningkat signifikan.
+
+[JUSTIFY] Lampu tungsten-halogen adalah implementasi paling sering dari prinsip ini dalam pengaturan laboratorium, memberikan keluaran cahaya putih yang stabil dan cocok untuk spektroskopi spektrum luas.

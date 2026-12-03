@@ -1,0 +1,7 @@
+[CENTER] Optical Splitter dan Combiner
+
+[JUSTIFY] Optical Splitter dan Combiner merupakan perangkat pasif yang berfungsi untuk mendistribusikan atau menggabungkan sinyal cahaya dalam jaringan serat optik. Perangkat ini biasanya dibangun menggunakan teknologi Fused Biconical Taper (FBT) atau Planar Lightwave Circuit (PLC), yang memungkinkan efisiensi tinggi dalam pembagian daya cahaya tanpa memerlukan sumber daya listrik aktif.
+
+[JUSTIFY] Dalam arsitektur Passive Optical Network (PON), optical splitter memegang peranan krusial sebagai titik percabangan yang mendistribusikan sinyal internet dari kantor pusat (Central Office) ke banyak pelanggan secara bersamaan. Penggunaan komponen pasif ini sangat menguntungkan karena tidak memerlukan pemeliharaan aktif di lapangan dan tahan terhadap kondisi lingkungan yang ekstrem.
+
+[JUSTIFY] Kualitas dan konsistensi dari komponen ini sangat berpengaruh terhadap link budget dalam sebuah sistem komunikasi optik. Karena setiap percabangan secara alami menyebabkan hilangnya daya sinyal, akurasi manufaktur dalam menjaga keseragaman pembagian cahaya sangatlah penting.

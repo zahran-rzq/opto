@@ -1,0 +1,9 @@
+[CENTER] Aplikasi Photomultiplier Tube
+
+[JUSTIFY] Scintillation counters menggunakan PMT untuk mendeteksi radiasi pengion dengan mengubah energi radiasi menjadi kilatan cahaya kecil di dalam kristal scintillator. Ketika partikel radiasi mengenai kristal, kristal akan memancarkan foton yang kemudian ditangkap oleh PMT untuk diubah menjadi pulsa listrik.
+
+[JUSTIFY] Sistem ini sangat vital dalam pemantauan radiasi di laboratorium nuklir dan medis, karena PMT mampu menghitung jumlah pulsa listrik yang dihasilkan secara real-time. Dengan menganalisis amplitudo pulsa, detektor dapat mengidentifikasi jenis dan tingkat energi radiasi yang dideteksi, menjadikannya alat utama dalam survei keamanan radiasi.
+
+[JUSTIFY] Dalam kedokteran nuklir, PMT dipasangkan dengan kristal scintillator pada kamera gamma dan sistem PET.
+
+[CENTER] Tempat gambar detektor scintillation berbasis PMT. Catatan: harus ada gambar kristal scintillator, photocathode, susunan dynode, anoda, dan arah penguatan elektron.

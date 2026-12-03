@@ -1,0 +1,7 @@
+[CENTER] Brewster Angle
+
+[JUSTIFY] Sudut Brewster terjadi ketika cahaya terpolarisasi sejajar bidang datang tidak dipantulkan oleh antarmuka dielektrik. Cahaya pantulnya terpolarisasi tegak lurus bidang datang. Menurut hukum Snell, n1 sin theta 1 sama dengan n2 sin theta 2. Pada kondisi Brewster, sinar pantul dan bias saling tegak lurus sehingga theta 2 sama dengan 90 derajat dikurangi theta 1. Substitusi hubungan tersebut memberi n1 sin theta 1 sama dengan n2 cos theta 1. Dengan membagi kedua ruas oleh n1 cos theta 1, diperoleh tan theta 1 sama dengan n2 per n1. Jadi, theta B sama dengan arctan(n2 per n1).
+
+[CENTER] Critical Angle
+
+[JUSTIFY] Sudut kritis adalah sudut datang minimum untuk pemantulan internal total saat cahaya merambat dari indeks bias tinggi ke rendah. Pada kondisi ini, theta 2 sama dengan 90 derajat dan sinar bias merambat sepanjang antarmuka. Hukum Snell memberi n1 sin theta C sama dengan n2 sin 90 derajat. Karena sin 90 derajat sama dengan 1, diperoleh sin theta C sama dengan n2 per n1. Jadi, theta C sama dengan arcsin(n2 per n1), dengan syarat n1 lebih besar daripada n2.

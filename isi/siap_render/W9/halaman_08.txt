@@ -1,0 +1,9 @@
+[CENTER] Aplikasi Avalanche Photodiode
+
+[JUSTIFY] APD digunakan dalam sistem LIDAR (Light Detection and Ranging) pada kendaraan otonom untuk mendeteksi jarak objek dengan mengirimkan pulsa laser dan mengukur waktu pantulannya. Karena sinyal pantulan dari objek yang jauh seringkali sangat lemah, sensitivitas tinggi APD diperlukan untuk mendeteksi foton balik tersebut secara akurat di tengah gangguan cahaya lingkungan.
+
+[JUSTIFY] Dengan kemampuan penguatan internalnya, APD memungkinkan sistem LIDAR menghasilkan peta kedalaman 3D yang resolusi tinggi di sekitar kendaraan.
+
+[JUSTIFY] Selain LIDAR, APD digunakan pada OTDR, deteksi fluoresensi, dan penerima optik jarak jauh yang harus menangkap pulsa sangat lemah. Rangkaian kendali perlu menjaga tegangan bias dan suhu agar penguatan tetap stabil tanpa meningkatkan derau secara berlebihan.
+
+[CENTER] Tempat gambar sistem LIDAR berbasis APD. Catatan: harus ada gambar pulsa laser menuju objek, cahaya pantul yang lemah, detektor APD, dan pengolahan waktu tempuh menjadi jarak.

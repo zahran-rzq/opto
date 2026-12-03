@@ -1,0 +1,7 @@
+[CENTER] Spectrophotometer
+
+[JUSTIFY] Spectrophotometer mengukur intensitas cahaya pada berbagai panjang gelombang setelah berinteraksi dengan sampel. Berdasarkan hukum Beer-Lambert, absorbansi berbanding lurus dengan konsentrasi dan panjang lintasan sehingga kadar zat dapat ditentukan secara kuantitatif. Hasil pengukuran biasanya disajikan sebagai spektrum absorbansi atau transmisi. Larutan blanko digunakan sebagai acuan sebelum absorbansi sampel diukur.
+
+[JUSTIFY] Dalam lingkungan laboratorium, spectrophotometer adalah alat standar yang digunakan dalam kimia analitik, biokimia, dan pengujian kualitas industri.
+
+[JUSTIFY] Keunggulan spectrophotometer terletak pada kecepatan analisis, kemudahan pengoperasian, serta sifatnya yang nondestruktif bagi sebagian besar sampel cair. Seiring dengan kemajuan teknologi fotodetektor dan sumber cahaya stabil, spectrophotometer terus menjadi instrumen tak tergantikan dalam riset medis, pemantauan lingkungan, serta pengembangan material baru di berbagai sektor manufaktur dan riset akademik global.

@@ -1,0 +1,7 @@
+[CENTER] Plastic Optical Fiber
+
+[JUSTIFY] Plastic optical fiber (POF) menggunakan polimer sebagai inti dan selubung sehingga lentur serta mudah dipasang. Diameter intinya yang besar memudahkan kopling cahaya dan penyambungan konektor tanpa peralatan fusion splicing yang rumit.
+
+[JUSTIFY] Karena materialnya yang berupa polimer, POF memiliki atenuasi cahaya yang jauh lebih tinggi dibandingkan serat kaca, sehingga penggunaannya terbatas pada jangkauan jarak yang sangat dekat, umumnya hanya puluhan hingga ratusan meter atau dalam satu gedung. Sifat optiknya yang fleksibel dan aman bagi mata karena menggunakan panjang gelombang cahaya yang berbeda menjadikannya populer dalam aplikasi otomotif, kendali sistem kontrol industri, dan jaringan rumah tangga sederhana.
+
+[JUSTIFY] Di masa depan, riset pada POF difokuskan pada peningkatan transparansi material polimer agar dapat digunakan untuk aplikasi dengan bandwidth yang lebih luas. Penggunaan POF kini mulai merambah ke perangkat elektronik konsumen sebagai antarmuka transmisi sinyal audio atau data antar periferal.

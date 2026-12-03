@@ -1,0 +1,7 @@
+[CENTER] Wavelength Division Multiplexing (WDM)
+
+[JUSTIFY] Wavelength Division Multiplexing (WDM) adalah teknologi transmisi yang menggabungkan banyak sinyal optik pada berbagai panjang gelombang (warna cahaya) ke dalam satu serat optik tunggal. Dengan menetapkan setiap kanal data ke panjang gelombang yang unik, kapasitas transmisi serat optik dapat ditingkatkan berkali-kali lipat tanpa perlu memasang kabel tambahan.
+
+[JUSTIFY] Keberhasilan WDM didukung oleh kemajuan dalam komponen fotonik presisi seperti filter interferensi tipis, arrayed waveguide gratings (AWG), dan penguat optik berbasis serat (EDFA). Fleksibilitas ini memungkinkan operator jaringan untuk meningkatkan kapasitas bandwidth secara modular sesuai dengan permintaan trafik data yang terus melonjak di pusat data dan jaringan telekomunikasi antar kota.
+
+[JUSTIFY] Implementasi WDM telah mengubah lanskap ekonomi komunikasi dunia dengan menurunkan biaya per bit transmisi secara drastis. Dengan adanya WDM, transmisi data terabit per detik melalui serat optik menjadi kenyataan yang mendukung pertumbuhan layanan internet, cloud computing, dan video streaming global.

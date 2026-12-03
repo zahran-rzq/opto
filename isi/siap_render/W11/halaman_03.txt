@@ -1,0 +1,7 @@
+[CENTER] Interferometer Filter
+
+[JUSTIFY] Interferometer filter menggunakan lapisan dielektrik tipis untuk menghasilkan interferensi konstruktif pada panjang gelombang target dan interferensi destruktif pada panjang gelombang lain. Ketebalan lapisan diatur presisi agar diperoleh pita transmisi sempit untuk memilih kanal optik. Filter ini bersifat pasif dan dapat dirancang untuk panjang gelombang kerja tertentu.
+
+[JUSTIFY] Presisi adalah karakteristik utama dari filter ini. Dibandingkan dengan jenis filter optik lainnya, interferometer filter mampu memberikan isolasi antar kanal yang jauh lebih baik, yang sangat krusial dalam jaringan serat optik padat di mana banyak kanal data harus berdampingan dalam rentang spektrum yang terbatas.
+
+[JUSTIFY] Aplikasi utama dari teknologi ini meliputi Thin Film Filters (TFF) yang digunakan dalam Dense Wavelength Division Multiplexing (DWDM). Karena kemampuannya dalam menyediakan isolasi yang tajam dan rugi-rugi insersi yang rendah, interferometer filter tetap menjadi elemen kunci dalam meningkatkan kapasitas transmisi data tanpa harus menambah jumlah kabel optik fisik.

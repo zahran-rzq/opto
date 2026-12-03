@@ -1,0 +1,7 @@
+[CENTER] Undersea Lightwave System
+
+[JUSTIFY] Undersea Lightwave System, atau sistem kabel bawah laut, adalah tulang punggung komunikasi dunia yang memungkinkan transfer data lintas benua melalui jaringan kabel serat optik yang terbentang di dasar samudra.
+
+[JUSTIFY] Pembangunan sistem bawah laut memerlukan perencanaan teknis yang luar biasa, mulai dari pemetaan rute dasar laut hingga penggunaan kapal khusus untuk penanaman kabel. Daya listrik untuk repeater ini dikirim dari stasiun pendaratan di daratan melalui konduktor tembaga yang terintegrasi di dalam struktur kabel, memastikan sistem dapat beroperasi tanpa intervensi manusia di tengah samudra yang dalam.
+
+[JUSTIFY] Sistem kabel bawah laut memfasilitasi hampir seluruh lalu lintas internet global, mencakup pertukaran data finansial, komunikasi suara, dan konten streaming antar benua. Keberadaan jaringan bawah laut yang kuat dan stabil adalah elemen strategis bagi kedaulatan digital dan stabilitas ekonomi global, menghubungkan ekonomi dunia dalam satu jaringan yang saling terintegrasi secara real-time.

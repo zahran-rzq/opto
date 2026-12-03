@@ -1,0 +1,7 @@
+[CENTER] Solid State Laser
+
+[JUSTIFY] Solid state laser adalah jenis laser yang menggunakan material padat, biasanya berupa kristal atau kaca yang didoping dengan ion tanah jarang atau logam transisi, sebagai medium penguatnya.
+
+[JUSTIFY] Keunggulan utama dari solid state laser terletak pada kepadatan energi yang sangat tinggi, stabilitas mekanis yang baik, dan kemampuannya untuk menghasilkan pulsa dengan energi sangat besar atau operasi gelombang kontinu (CW) yang stabil. Karena mediumnya berupa kristal yang kokoh, perangkat ini cenderung lebih ringkas dan tahan lama dibandingkan laser gas. Selain Nd-YAG, variasi lain seperti laser kristal Ti-Sapphire sangat populer dalam riset ilmiah karena kemampuannya untuk menghasilkan pulsa ultrasingkat dalam skala femtodetik, yang sangat penting untuk studi dinamika molekuler.
+
+[JUSTIFY] Penerapan solid state laser sangat luas, terutama dalam industri manufaktur untuk pemotongan, pengelasan, dan penandaan material logam atau plastik yang presisi. Ketangguhan dan fleksibilitas spektrum yang ditawarkan menjadikannya tulang punggung dalam berbagai aplikasi optoelektronika kelas industri dan riset canggih.

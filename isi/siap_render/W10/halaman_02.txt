@@ -1,0 +1,7 @@
+[CENTER] Single Mode Optical Fiber
+
+[JUSTIFY] Single mode optical fiber dirancang khusus dengan diameter inti yang sangat kecil, sebanding dengan panjang gelombang cahaya yang digunakan, sehingga hanya satu mode cahaya yang dapat merambat melaluinya. Dengan membatasi propagasi cahaya pada satu mode saja, dispersi modal yang menjadi kendala utama pada serat multimode dapat dihilangkan sepenuhnya. Hal ini memberikan kemampuan transmisi data yang sangat tinggi dan jarak tempuh yang jauh tanpa degradasi sinyal yang berarti, menjadikannya standar utama untuk jaringan telekomunikasi jarak jauh.
+
+[JUSTIFY] Karena intinya yang sangat sempit, penyiapan dan penyambungan serat ini memerlukan ketelitian yang sangat tinggi serta peralatan khusus agar posisi antarserat dapat disejajarkan dengan presisi mikrometer. Penggunaan sumber cahaya laser sebagai transmitter sangat diperlukan untuk memastikan cahaya dapat masuk dengan efisien ke dalam inti serat yang kecil.
+
+[JUSTIFY] Teknologi ini terus mengalami inovasi, terutama dalam pengurangan atenuasi sinyal untuk mendukung transmisi data interkontinental.

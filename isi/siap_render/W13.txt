@@ -1,0 +1,37 @@
+[CENTER] Rangefinder Laser
+
+[JUSTIFY] Rangefinder laser mengukur jarak dengan mengirim pulsa laser ke target dan mendeteksi pantulannya. Dengan prinsip Time of Flight, jarak dihitung dari kecepatan cahaya dikalikan waktu tempuh bolak-balik kemudian dibagi dua.
+
+[JUSTIFY] Perangkat ini sangat diandalkan dalam berbagai aplikasi profesional karena akurasinya yang jauh melampaui metode pengukuran mekanis atau ultrasonik. Dalam bidang konstruksi dan survei pertanahan, rangefinder laser memungkinkan pengukuran jarak, ketinggian, dan luas area yang rumit dilakukan secara instan oleh satu orang. Keunggulan utama perangkat ini adalah kemampuannya menembus kondisi lingkungan yang menantang dan memberikan hasil secara real-time dengan tingkat margin kesalahan yang sangat rendah, yang krusial untuk standar keamanan dan efisiensi proyek teknis.
+
+[JUSTIFY] Selain digunakan dalam alat survei genggam, teknologi rangefinder laser telah diintegrasikan secara luas ke dalam sistem yang lebih kompleks, seperti kamera fotografer untuk fokus otomatis, sistem keamanan, dan teknologi navigasi robotika.
+[CENTER] Interferometer dan Aplikasinya
+
+[JUSTIFY] Interferometer membagi cahaya menjadi dua jalur lalu menggabungkannya kembali untuk membentuk pola interferensi. Perubahan panjang lintasan optik menggeser pola tersebut sehingga perpindahan, getaran, atau perubahan indeks bias dapat diukur dengan sangat teliti. Pola terang dan gelap yang terbentuk menjadi dasar pembacaan hasil pengukuran.
+
+[JUSTIFY] Aplikasi interferometer sangat luas dan mencakup bidang-bidang penelitian yang membutuhkan akurasi tingkat sub-mikron atau bahkan sub-atom.
+
+[JUSTIFY] Selain itu, teknik interferometri juga diterapkan dalam spektroskopi inframerah transformasi Fourier (FTIR) untuk mengidentifikasi komposisi kimia material dengan resolusi tinggi.
+
+[JUSTIFY] Dalam praktiknya, kestabilan suhu, getaran, dan keselarasan berkas sangat memengaruhi hasil pengukuran. Kalibrasi yang teliti diperlukan agar perubahan pola interferensi benar-benar berasal dari besaran yang diukur.
+[CENTER] Spectrophotometer
+
+[JUSTIFY] Spectrophotometer mengukur intensitas cahaya pada berbagai panjang gelombang setelah berinteraksi dengan sampel. Berdasarkan hukum Beer-Lambert, absorbansi berbanding lurus dengan konsentrasi dan panjang lintasan sehingga kadar zat dapat ditentukan secara kuantitatif. Hasil pengukuran biasanya disajikan sebagai spektrum absorbansi atau transmisi. Larutan blanko digunakan sebagai acuan sebelum absorbansi sampel diukur.
+
+[JUSTIFY] Dalam lingkungan laboratorium, spectrophotometer adalah alat standar yang digunakan dalam kimia analitik, biokimia, dan pengujian kualitas industri.
+
+[JUSTIFY] Keunggulan spectrophotometer terletak pada kecepatan analisis, kemudahan pengoperasian, serta sifatnya yang nondestruktif bagi sebagian besar sampel cair. Seiring dengan kemajuan teknologi fotodetektor dan sumber cahaya stabil, spectrophotometer terus menjadi instrumen tak tergantikan dalam riset medis, pemantauan lingkungan, serta pengembangan material baru di berbagai sektor manufaktur dan riset akademik global.
+[CENTER] Rangkuman Artikel: Remote Gas Detection Using Multi-filter Infrared Imaging and a Deep Learning Method
+
+[JUSTIFY] Penelitian ini mengembangkan sistem deteksi gas jarak jauh yang inovatif dengan mengintegrasikan kamera termal (mlx90640) sebagai sensor utama, yang dilengkapi dengan susunan filter optik bandpass untuk memanipulasi spektrum inframerah (IR) yang diterima.
+
+[JUSTIFY] Aspek optoelektronika yang paling krusial dalam sistem ini adalah penggunaan enam filter bandpass optik yang dipilih secara spesifik (4,63 mikrometer hingga 12 mikrometer) untuk mencocokkan puncak serapan gas target seperti amonia, butana, alkohol, dan bensin. Filter-filter ini, yang didesain menggunakan struktur etalon (resonator antara dua Distributed Bragg Reflectors), memungkinkan sistem untuk melakukan pemindaian multispektral sederhana tanpa memerlukan mekanisme dispersif yang kompleks atau mahal seperti pada spektrometer konvensional. Dengan membatasi spektrum cahaya yang mencapai detektor, sistem ini secara efektif mempertinggi rasio signal-to-noise (SNR) dan memungkinkan algoritma Convolutional Neural Network (CNN) untuk mengenali pola intensitas yang berbeda pada setiap filter sebagai tanda tangan spektral gas.
+[CENTER] Rangkuman Artikel: Evaluasi dan Potensi Sistem
+
+[JUSTIFY] Sistem ini menunjukkan bahwa integrasi antara perangkat optik berbiaya rendah dan pemrosesan data cerdas dapat mencapai akurasi deteksi gas yang kompetitif, bahkan untuk campuran gas yang kompleks. Keberhasilan metode ini dalam membedakan berbagai campuran gas dengan akurasi hingga 94 persen menegaskan potensi besar teknologi citra inframerah multispektral dalam aplikasi pemantauan industri dan laboratorium yang aman dan non-kontak.
+
+[JUSTIFY] Kelebihan utama pendekatan ini adalah penggunaan kamera termal berbiaya rendah dan filter pasif tanpa bagian pemindaian yang rumit. Namun, hasil pengukuran tetap dipengaruhi suhu latar, kelembapan, jarak, serta konsentrasi gas.
+
+[JUSTIFY] Pengembangan berikutnya dapat diarahkan pada validasi lapangan, penambahan jenis gas, dan pengujian jangka panjang.
+
+[CENTER] Tempat gambar sistem deteksi gas multispektral. Catatan: harus ada gambar sumber gas, kamera termal dengan enam filter bandpass, sensor lingkungan, dan tahap klasifikasi CNN.

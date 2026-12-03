@@ -1,0 +1,21 @@
+[CENTER] Brewster Angle
+
+[JUSTIFY] Sudut Brewster terjadi ketika cahaya terpolarisasi sejajar bidang datang tidak dipantulkan oleh antarmuka dielektrik. Cahaya pantulnya terpolarisasi tegak lurus bidang datang. Menurut hukum Snell, n1 sin theta 1 sama dengan n2 sin theta 2. Pada kondisi Brewster, sinar pantul dan bias saling tegak lurus sehingga theta 2 sama dengan 90 derajat dikurangi theta 1. Substitusi hubungan tersebut memberi n1 sin theta 1 sama dengan n2 cos theta 1. Dengan membagi kedua ruas oleh n1 cos theta 1, diperoleh tan theta 1 sama dengan n2 per n1. Jadi, theta B sama dengan arctan(n2 per n1).
+
+[CENTER] Critical Angle
+
+[JUSTIFY] Sudut kritis adalah sudut datang minimum untuk pemantulan internal total saat cahaya merambat dari indeks bias tinggi ke rendah. Pada kondisi ini, theta 2 sama dengan 90 derajat dan sinar bias merambat sepanjang antarmuka. Hukum Snell memberi n1 sin theta C sama dengan n2 sin 90 derajat. Karena sin 90 derajat sama dengan 1, diperoleh sin theta C sama dengan n2 per n1. Jadi, theta C sama dengan arcsin(n2 per n1), dengan syarat n1 lebih besar daripada n2.
+[CENTER] Wire Grid Polarizer
+
+[JUSTIFY] Wire grid polarizer adalah perangkat optik canggih yang dirancang untuk mengontrol status polarisasi cahaya secara selektif dengan memanfaatkan struktur fisik berskala mikro. Perangkat ini terdiri dari deretan kabel logam yang sangat halus dan dipasang secara sejajar di atas substrat transparan.
+
+[JUSTIFY] Medan listrik yang sejajar dengan kabel logam menginduksi arus elektron sehingga komponen tersebut diserap atau dipantulkan. Sebaliknya, medan listrik yang tegak lurus kabel tidak menginduksi arus yang signifikan dan dapat melewati celah. Perbedaan respons inilah yang menyeleksi polarisasi cahaya.
+
+[JUSTIFY] Keunggulan utama dari wire grid polarizer dibandingkan dengan jenis polarizer tradisional lainnya adalah kemampuannya untuk beroperasi di rentang spektrum yang sangat luas, mulai dari inframerah jauh hingga spektrum tampak. Karena strukturnya yang sangat tahan panas dan stabil secara mekanis, perangkat ini sering digunakan dalam aplikasi spektrum inframerah, seperti pada spektroskopi FTIR atau dalam teleskop ruang angkasa untuk mengamati emisi termal.
+[CENTER] Polarimeter
+
+[JUSTIFY] Polarimeter adalah instrumen optik yang dirancang untuk mengukur rotasi bidang polarisasi cahaya saat melewati zat yang bersifat optik aktif, seperti larutan gula atau senyawa organik kiral. Prinsip kerjanya didasarkan pada interaksi molekul kiral dengan gelombang cahaya yang terpolarisasi linier.
+
+[JUSTIFY] Instrumen ini terdiri dari sumber cahaya, polarizer tetap, tabung sampel, dan analisator yang dapat diputar. Setelah cahaya terpolarisasi melewati sampel, analisator diputar hingga intensitas mencapai titik tertentu. Perubahan posisi analisator digunakan untuk menentukan sudut rotasi bidang polarisasi.
+
+[JUSTIFY] Dalam industri kimia dan farmasi, polarimeter memegang peranan vital dalam kontrol kualitas dan analisis konsentrasi. Secara matematis, hubungan rotasi optik didefinisikan oleh hukum Biot, di mana sudut rotasi sebanding dengan produk konsentrasi larutan, panjang tabung, dan rotasi spesifik zat tersebut. Keakuratan pengukuran polarimeter bergantung pada stabilitas sumber cahaya, kejernihan sampel dari partikel pengganggu, dan presisi mekanisme pemutaran analisator.

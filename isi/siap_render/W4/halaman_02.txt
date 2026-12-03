@@ -1,0 +1,7 @@
+[CENTER] LED Display
+
+[JUSTIFY] LED Display adalah teknologi layar yang menggunakan ribuan hingga jutaan dioda pemancar cahaya (LED) kecil sebagai piksel untuk membentuk gambar dan video. Dengan mengatur kecerahan masing-masing sub-piksel secara elektronik, layar dapat menghasilkan spektrum warna yang luas dan tingkat kontras yang sangat tinggi, memungkinkan tampilan visual yang tajam dan dinamis.
+
+[JUSTIFY] Terdapat dua jenis utama LED display yang populer saat ini, yakni Direct View LED dan LCD dengan LED backlight.
+
+[JUSTIFY] Inovasi terbaru dalam LED Display mencakup teknologi MicroLED dan MiniLED, yang mengecilkan ukuran dioda hingga skala mikrometer untuk mendapatkan resolusi yang jauh lebih tinggi dan hitam yang lebih pekat. Teknologi ini menawarkan respons waktu yang sangat cepat dan tidak memiliki masalah burn-in seperti pada layar OLED, menjadikannya teknologi tampilan yang sangat tangguh untuk berbagai aplikasi profesional dan konsumen. Keandalan dan kecerahan yang mampu dihasilkan oleh LED display memastikan dominasinya dalam pasar perangkat tampilan visual kelas atas.

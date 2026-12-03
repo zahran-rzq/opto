@@ -1,0 +1,7 @@
+[CENTER] Aplikasi Laser di bidang Biomedis
+
+[JUSTIFY] Aplikasi laser dalam bidang biomedis telah merevolusi prosedur medis dengan menawarkan presisi yang luar biasa dan tingkat invasif yang minimal. Kemampuan laser untuk difokuskan pada titik yang sangat kecil memungkinkan dokter melakukan operasi yang sangat detail yang tidak mungkin dicapai dengan pisau bedah konvensional.
+
+[JUSTIFY] Selain bedah, laser juga berperan penting dalam diagnostik dan terapi penyakit kulit (dermatologi). Dalam terapi fotodinamik, laser digunakan untuk mengaktifkan agen peka cahaya yang disuntikkan ke dalam tubuh untuk menghancurkan sel kanker secara selektif tanpa merusak sel sehat. Teknologi ini terus berkembang dengan integrasi laser serat optik yang dapat dimasukkan melalui endoskopi ke dalam organ dalam untuk prosedur bedah minimal invasif.
+
+[JUSTIFY] Keunggulan lain dari penggunaan laser di bidang biomedis adalah kemampuannya dalam sterilisasi dan pengurangan rasa sakit pasca-operasi. Penggunaan laser untuk memotong jaringan cenderung menyegel ujung saraf dan pembuluh darah kecil secara bersamaan, yang secara signifikan mengurangi perdarahan dan pembengkakan.

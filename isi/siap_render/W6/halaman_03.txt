@@ -1,0 +1,7 @@
+[CENTER] Dye Laser
+
+[JUSTIFY] Dye laser atau laser zat warna adalah jenis laser yang menggunakan larutan organik pewarna kompleks yang dilarutkan dalam pelarut cair sebagai medium penguatnya. Hal ini dicapai dengan mengganti larutan pewarna atau mengatur mekanisme filtrasi optik di dalam rongga laser, yang memberikan fleksibilitas luar biasa bagi peneliti untuk memilih frekuensi cahaya yang sangat spesifik yang tidak dapat disediakan oleh laser dengan medium padat atau gas.
+
+[JUSTIFY] Prinsip kerja dye laser melibatkan eksitasi molekul pewarna organik menggunakan sumber energi eksternal, seperti laser lain (laser pompa) atau lampu kilat berintensitas tinggi. Karena mediumnya berupa cairan yang bersirkulasi, panas yang dihasilkan oleh proses pemompaan dapat dengan mudah didinginkan, sehingga memungkinkan operasi laser yang kontinu tanpa risiko kerusakan material akibat panas berlebih.
+
+[JUSTIFY] Dalam praktik riset, dye laser sangat dihargai dalam spektroskopi laser tingkat lanjut, pemisahan isotop, dan studi fotokimia di mana kontrol panjang gelombang yang presisi sangat krusial.

@@ -1,0 +1,7 @@
+[CENTER] Wire Grid Polarizer
+
+[JUSTIFY] Wire grid polarizer adalah perangkat optik canggih yang dirancang untuk mengontrol status polarisasi cahaya secara selektif dengan memanfaatkan struktur fisik berskala mikro. Perangkat ini terdiri dari deretan kabel logam yang sangat halus dan dipasang secara sejajar di atas substrat transparan.
+
+[JUSTIFY] Medan listrik yang sejajar dengan kabel logam menginduksi arus elektron sehingga komponen tersebut diserap atau dipantulkan. Sebaliknya, medan listrik yang tegak lurus kabel tidak menginduksi arus yang signifikan dan dapat melewati celah. Perbedaan respons inilah yang menyeleksi polarisasi cahaya.
+
+[JUSTIFY] Keunggulan utama dari wire grid polarizer dibandingkan dengan jenis polarizer tradisional lainnya adalah kemampuannya untuk beroperasi di rentang spektrum yang sangat luas, mulai dari inframerah jauh hingga spektrum tampak. Karena strukturnya yang sangat tahan panas dan stabil secara mekanis, perangkat ini sering digunakan dalam aplikasi spektrum inframerah, seperti pada spektroskopi FTIR atau dalam teleskop ruang angkasa untuk mengamati emisi termal.

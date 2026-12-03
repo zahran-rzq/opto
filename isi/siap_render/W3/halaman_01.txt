@@ -1,0 +1,7 @@
+[CENTER] Modulator Pockels
+
+[JUSTIFY] Modulator Pockels merupakan komponen elektro-optik yang sangat krusial dalam sistem laser modern, terutama yang memerlukan kontrol intensitas atau status polarisasi dengan kecepatan sangat tinggi. Perangkat ini didasarkan pada efek Pockels, di mana kristal non-sentrosimetrik tertentu mengalami perubahan indeks bias yang sebanding secara linier dengan medan listrik eksternal yang diberikan.
+
+[JUSTIFY] Kecepatan respons modulator Pockels sangat cepat, sering kali mencapai skala nanodetik, yang jauh melampaui kemampuan modulasi mekanis apa pun. Selain itu, perangkat ini digunakan dalam komunikasi optik sebagai modulator intensitas untuk mengubah data digital menjadi pulsa cahaya dengan kecepatan gigabit.
+
+[JUSTIFY] Selain aplikasinya dalam q-switching, perangkat ini juga memainkan peran vital dalam eksperimen optik kuantum dan sistem pengiriman pulsa laser ultrasingkat. Meskipun memerlukan tegangan tinggi untuk pengoperasiannya, efisiensi dan fleksibilitas kontrol yang ditawarkan oleh teknologi ini tetap menjadikannya standar industri yang belum tergantikan dalam sistem laser canggih.

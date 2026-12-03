@@ -1,0 +1,7 @@
+[CENTER] Acousto-Optic Modulator
+
+[JUSTIFY] Acousto-Optic Modulator (AOM) menggunakan transduser piezoelektrik untuk membangkitkan gelombang akustik di dalam kristal. Wilayah kompresi dan rarefaksi membentuk kisi difraksi bergerak yang dapat mengatur intensitas, frekuensi, atau arah berkas cahaya.
+
+[JUSTIFY] Fungsi paling umum dari AOM adalah sebagai modulator intensitas laser, di mana intensitas cahaya terdifraksi dikontrol dengan memvariasikan amplitudo sinyal listrik yang masuk ke transduser. Dengan mengatur daya akustik, persentase cahaya yang dibelokkan dapat diatur dari hampir nol hingga mencapai efisiensi maksimum. Hal ini memungkinkan kontrol cepat atas daya output laser, sangat berguna dalam aplikasi seperti pemrosesan material laser, pencetakan laser, dan sistem komunikasi serat optik, di mana durasi pulsa dan tingkat intensitas harus diatur dengan sangat presisi.
+
+[JUSTIFY] Selain modulasi intensitas, AOM juga digunakan untuk menggeser frekuensi cahaya melalui efek Doppler yang terjadi akibat pergerakan kisi akustik. Cahaya yang terbelokkan akan mengalami pergeseran frekuensi sebesar frekuensi gelombang akustik yang digunakan.

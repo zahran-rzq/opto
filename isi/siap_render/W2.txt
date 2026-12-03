@@ -1,0 +1,21 @@
+[CENTER] Discrete dan Continuous Spectrum Light Source
+
+[JUSTIFY] Sumber cahaya spektrum diskret memancarkan energi pada panjang gelombang spesifik yang terkuantisasi, sesuai dengan transisi elektronik antar tingkat energi diskret di dalam atom atau molekul. Contoh praktis yang umum meliputi lampu lucutan gas, seperti lampu merkuri atau natrium, di mana eksitasi gas menyebabkan emisi foton pada frekuensi yang sangat presisi. Laser juga berfungsi sebagai sumber diskret, meskipun memberikan manfaat tambahan berupa koherensi, monokromatisitas, dan intensitas tinggi dalam lebar pita spektrum yang sangat sempit tersebut.
+
+[JUSTIFY] Sumber cahaya spektrum kontinu menghasilkan radiasi di seluruh rentang panjang gelombang yang luas dan tidak terputus, bukan pada frekuensi yang terisolasi. Saat suhu sumber meningkat, intensitas puncak bergeser ke panjang gelombang yang lebih pendek dan total keluaran daya meningkat signifikan.
+
+[JUSTIFY] Lampu tungsten-halogen adalah implementasi paling sering dari prinsip ini dalam pengaturan laboratorium, memberikan keluaran cahaya putih yang stabil dan cocok untuk spektroskopi spektrum luas.
+[CENTER] Prism Monochromator
+
+[JUSTIFY] Monokromator prisma memanfaatkan indeks bias material yang bergantung pada panjang gelombang lambda. Saat cahaya polikromatik melewati prisma, setiap panjang gelombang dibelokkan dengan sudut berbeda sehingga warna-warnanya terpisah. Dispersi sudut dinyatakan sebagai turunan sudut deviasi delta terhadap lambda.
+
+[JUSTIFY] Dispersi sudut ini bersifat nonlinier, yang merupakan karakteristik signifikan dari sistem berbasis prisma. Desain mekanis harus memperhitungkan nonlinieritas ini saat mengkalibrasi rotasi prisma atau posisi celah keluar untuk memilih panjang gelombang tertentu.
+
+[JUSTIFY] Salah satu keunggulan utama monokromator prisma adalah efisiensi optiknya yang tinggi dan tidak adanya tumpang tindih orde difraksi. Ini menghilangkan risiko cahaya liar dari orde sekunder yang mencemari sinyal keluaran. Akibatnya, monokromator prisma sangat berguna dalam aplikasi yang memerlukan rasio signal-to-noise yang tinggi di berbagai panjang gelombang tanpa memerlukan filter penyortir orde yang kompleks.
+[CENTER] Diffraction Grating Monochromator
+
+[JUSTIFY] Monokromator kisi difraksi menggunakan alur paralel yang rapat untuk menghasilkan interferensi cahaya. Hubungan kisinya adalah m lambda sama dengan d kali (sin theta i plus minus sin theta m), dengan m sebagai orde, d sebagai jarak alur, theta i sebagai sudut datang, dan theta m sebagai sudut difraksi. Dengan memutar kisi, panjang gelombang yang melewati celah keluar dapat dipilih secara berurutan tanpa memindahkan sumber cahaya atau sampel.
+
+[JUSTIFY] Dispersi sudut kisi, yang diberikan oleh d theta m per d lambda, kira-kira konstan di seluruh spektrum, yang memberikan keuntungan signifikan dibandingkan sistem prisma. Karena dispersinya tinggi dan konsisten, monokromator kisi umumnya mampu mencapai resolusi spektrum yang unggul, memungkinkan pemisahan yang tepat dari panjang gelombang yang sangat dekat dalam sampel yang kompleks.
+
+[JUSTIFY] Karena interferensi konstruktif dapat terjadi pada beberapa orde m, cahaya lambda pada orde pertama dapat berimpit dengan lambda per 2 pada orde kedua sehingga filter penyortir orde diperlukan untuk menjaga kemurnian keluaran.

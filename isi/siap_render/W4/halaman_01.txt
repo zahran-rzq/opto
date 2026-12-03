@@ -1,0 +1,7 @@
+[CENTER] White LED
+
+[JUSTIFY] White LED (Light Emitting Diode) menghasilkan cahaya putih melalui penggabungan spektrum. Pada metode yang umum, LED biru mengeksitasi fosfor kuning, lalu perpaduan sisa cahaya biru dan cahaya kuning dipersepsikan sebagai warna putih. Metode ini relatif sederhana, efisien, dan banyak digunakan pada perangkat pencahayaan. Keseimbangan kedua warna menentukan tampilan putih yang dihasilkan.
+
+[JUSTIFY] Selain metode fosfor, teknik lain yang digunakan adalah RGB (Red-Green-Blue) mixing, di mana tiga chip LED dengan warna primer berbeda ditempatkan dalam satu paket. Metode ini menawarkan kontrol spektrum yang lebih baik dan efisiensi yang lebih tinggi dalam aplikasi khusus, meskipun memerlukan sirkuit kontrol elektronik yang jauh lebih kompleks untuk memastikan keseimbangan warna yang konsisten.
+
+[JUSTIFY] Keunggulan utama White LED terletak pada efisiensi energi yang sangat tinggi, masa pakai yang panjang, dan ukuran fisiknya yang sangat ringkas dibandingkan dengan lampu pijar atau lampu fluoresen.

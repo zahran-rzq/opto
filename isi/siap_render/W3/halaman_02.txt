@@ -1,0 +1,7 @@
+[CENTER] Modulator Faraday
+
+[JUSTIFY] Modulator Faraday memanfaatkan efek Faraday, yaitu fenomena rotasi bidang polarisasi cahaya yang terjadi saat cahaya merambat melalui material magnetik yang ditempatkan dalam medan magnet statis atau dinamis yang searah dengan propagasi cahaya.
+
+[JUSTIFY] Prinsip kerja modulator ini melibatkan penggunaan material magneto-optik, seperti kristal terbium gallium garnet (TGG) atau kaca terdoping terbium, yang ditempatkan di dalam kumparan elektromagnetik.
+
+[JUSTIFY] Dalam implementasi sistem optik tingkat tinggi, modulator Faraday sangat diperlukan untuk menjaga stabilitas sistem laser dari pengaruh cahaya liar atau pantulan balik yang tidak diinginkan. Tanpa isolasi yang efektif, energi pantulan dapat menyebabkan ketidakstabilan frekuensi, fluktuasi intensitas, bahkan kerusakan permanen pada dioda laser. Selain fungsi isolasi, perangkat ini juga digunakan dalam sensor arus listrik berbasis serat optik, di mana rotasi polarisasi yang diinduksi oleh arus listrik pada kawat di sekitar serat dapat diukur untuk memantau beban arus secara akurat dan aman.

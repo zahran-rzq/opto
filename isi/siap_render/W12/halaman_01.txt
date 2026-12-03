@@ -1,0 +1,7 @@
+[CENTER] Time Division Multiplexing (TDM)
+
+[JUSTIFY] Time Division Multiplexing (TDM) mengirimkan beberapa aliran data melalui satu kanal dengan memberikan time slot yang berbeda secara bergantian. Penerima menggunakan sinkronisasi waktu untuk mengenali slot setiap pengguna dan memisahkan kembali datanya secara akurat.
+
+[JUSTIFY] Keunggulan utama TDM terletak pada kesederhanaannya dalam mengintegrasikan berbagai jenis data digital ke dalam satu alur komunikasi. Oleh karena itu, dalam infrastruktur jaringan optik modern, TDM sering dikombinasikan dengan teknik lainnya untuk memaksimalkan kapasitas total kanal transmisi.
+
+[JUSTIFY] Dalam implementasi praktis, TDM telah menjadi fondasi bagi standar jaringan sinkron seperti SONET (Synchronous Optical Networking) dan SDH (Synchronous Digital Hierarchy). Meskipun teknologi multiplexing berbasis panjang gelombang kini mendominasi transmisi jarak jauh, teknik TDM tetap relevan dan digunakan secara luas dalam jaringan akses lokal dan perangkat keras komunikasi data di tingkat pengguna akhir.

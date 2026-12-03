@@ -1,0 +1,28 @@
+[CENTER] Step Index Multimode Optical Fiber
+
+[JUSTIFY] Step index multimode optical fiber merupakan jenis serat optik paling dasar yang memiliki inti dengan indeks bias seragam. Karena diameter intinya relatif besar, serat ini memungkinkan berbagai mode cahaya untuk merambat secara bersamaan. Namun, struktur ini menyebabkan dispersi modal yang signifikan, di mana jalur cahaya yang berbeda menempuh jarak tempuh yang tidak sama, sehingga membatasi lebar pita frekuensi dan jarak transmisi.
+
+[JUSTIFY] Karakteristik fisik serat ini memudahkan proses penyambungan dan pemasangan konektor, sehingga biaya instalasi menjadi lebih efisien untuk aplikasi jarak pendek. Karena intinya yang besar, kopling cahaya dari sumber seperti LED menjadi sangat mudah dilakukan. Meskipun dispersi modal membatasi kecepatan data yang tinggi, serat ini masih sering digunakan dalam jaringan lokal, transmisi data dalam gedung, dan aplikasi industri yang tidak memerlukan kecepatan transmisi ultra-tinggi namun tetap menginginkan kemudahan integrasi.
+
+[JUSTIFY] Dalam pengembangannya, keterbatasan transmisi data pada serat ini memicu kebutuhan untuk optimasi lebih lanjut.
+[CENTER] Single Mode Optical Fiber
+
+[JUSTIFY] Single mode optical fiber dirancang khusus dengan diameter inti yang sangat kecil, sebanding dengan panjang gelombang cahaya yang digunakan, sehingga hanya satu mode cahaya yang dapat merambat melaluinya. Dengan membatasi propagasi cahaya pada satu mode saja, dispersi modal yang menjadi kendala utama pada serat multimode dapat dihilangkan sepenuhnya. Hal ini memberikan kemampuan transmisi data yang sangat tinggi dan jarak tempuh yang jauh tanpa degradasi sinyal yang berarti, menjadikannya standar utama untuk jaringan telekomunikasi jarak jauh.
+
+[JUSTIFY] Karena intinya yang sangat sempit, penyiapan dan penyambungan serat ini memerlukan ketelitian yang sangat tinggi serta peralatan khusus agar posisi antarserat dapat disejajarkan dengan presisi mikrometer. Penggunaan sumber cahaya laser sebagai transmitter sangat diperlukan untuk memastikan cahaya dapat masuk dengan efisien ke dalam inti serat yang kecil.
+
+[JUSTIFY] Teknologi ini terus mengalami inovasi, terutama dalam pengurangan atenuasi sinyal untuk mendukung transmisi data interkontinental.
+[CENTER] Graded Index Multimode Optical Fiber
+
+[JUSTIFY] Graded index multimode optical fiber memiliki indeks bias tertinggi di pusat inti dan menurun menuju selubung. Profil ini membuat mode pada lintasan luar bergerak lebih cepat daripada mode di pusat sehingga waktu tempuhnya menjadi hampir sama dan dispersi modal berkurang.
+
+[JUSTIFY] Peningkatan performa dalam hal dispersi membuat serat tipe ini lebih unggul dibandingkan serat multimode step index tradisional dalam aplikasi jaringan data kecepatan tinggi.
+
+[JUSTIFY] Implementasi serat graded index saat ini sering ditemukan dalam standar serat optik multimode modern seperti OM3 atau OM4 yang dioptimalkan untuk transmisi sinyal laser. Penggunaan laser dioda dalam kombinasi dengan serat graded index memungkinkan tercapainya kecepatan transmisi data hingga skala puluhan gigabit per detik dalam pusat data. Dengan keseimbangan antara kemudahan instalasi, biaya yang kompetitif, dan kapabilitas transmisi yang andal, serat ini terus menjadi komponen kunci dalam menghubungkan infrastruktur IT di lingkungan korporasi maupun pusat data.
+[CENTER] Plastic Optical Fiber
+
+[JUSTIFY] Plastic optical fiber (POF) menggunakan polimer sebagai inti dan selubung sehingga lentur serta mudah dipasang. Diameter intinya yang besar memudahkan kopling cahaya dan penyambungan konektor tanpa peralatan fusion splicing yang rumit.
+
+[JUSTIFY] Karena materialnya yang berupa polimer, POF memiliki atenuasi cahaya yang jauh lebih tinggi dibandingkan serat kaca, sehingga penggunaannya terbatas pada jangkauan jarak yang sangat dekat, umumnya hanya puluhan hingga ratusan meter atau dalam satu gedung. Sifat optiknya yang fleksibel dan aman bagi mata karena menggunakan panjang gelombang cahaya yang berbeda menjadikannya populer dalam aplikasi otomotif, kendali sistem kontrol industri, dan jaringan rumah tangga sederhana.
+
+[JUSTIFY] Di masa depan, riset pada POF difokuskan pada peningkatan transparansi material polimer agar dapat digunakan untuk aplikasi dengan bandwidth yang lebih luas. Penggunaan POF kini mulai merambah ke perangkat elektronik konsumen sebagai antarmuka transmisi sinyal audio atau data antar periferal.

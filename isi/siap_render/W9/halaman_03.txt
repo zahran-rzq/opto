@@ -1,0 +1,7 @@
+[CENTER] Solar Cell
+
+[JUSTIFY] Solar cell, atau sel fotovoltaik, mengubah energi matahari menjadi listrik melalui efek fotovoltaik. Foton yang diserap semikonduktor membentuk pasangan elektron dan hole, lalu medan internal pada sambungan p-n mengarahkan muatan sehingga mengalir sebagai arus listrik. Listrik arus searah yang dihasilkan dapat langsung digunakan atau disimpan dalam baterai.
+
+[JUSTIFY] Perkembangan teknologi solar cell saat ini berfokus pada peningkatan efisiensi konversi energi dan pengurangan biaya produksi melalui material seperti silikon polikristalin, monokristalin, hingga film tipis. Sel-sel ini disusun dalam modul untuk membentuk panel surya yang mampu bekerja secara berkelanjutan selama bertahun-tahun dengan pemeliharaan minimal. Karena sifatnya yang modular, solar cell dapat diimplementasikan dalam skala kecil untuk kebutuhan rumah tangga hingga skala besar untuk pembangkit listrik tenaga surya (PLTS) yang terhubung ke jaringan listrik nasional.
+
+[JUSTIFY] Transisi menuju energi terbarukan menjadikan solar cell sebagai komponen krusial dalam mitigasi perubahan iklim global.

@@ -1,0 +1,7 @@
+[CENTER] Acousto-Optic Tunable Filter
+
+[JUSTIFY] Acousto-Optic Tunable Filter (AOTF) adalah perangkat optik berbasis kristal yang memungkinkan seleksi panjang gelombang secara elektronik dengan memanfaatkan interaksi antara gelombang suara (ultrasonik) dan gelombang cahaya.
+
+[JUSTIFY] Keunggulan utama dari AOTF adalah kemampuannya untuk melakukan tuning atau penyetelan panjang gelombang secara instan hanya dengan mengubah frekuensi sinyal listrik yang menggerakkan transduser ultrasonik. Karena tidak ada bagian mekanis yang bergerak, proses pemilihan panjang gelombang ini berlangsung sangat cepat dan sangat akurat. Hal ini memungkinkan perangkat untuk melakukan pemindaian spektrum secara dinamis atau mengisolasi beberapa panjang gelombang secara bersamaan dengan memodulasi sinyal RF (Radio Frequency) yang kompleks, memberikan fleksibilitas yang tidak mungkin dicapai oleh filter optik tradisional.
+
+[JUSTIFY] AOTF banyak digunakan dalam spektroskopi inframerah jauh, sistem pencitraan multispektral, dan pemantauan kualitas material secara real-time.

@@ -1,0 +1,22 @@
+CATATAN GAMBAR
+
+Halaman berikut memakai placeholder karena gambar belum tersedia.
+Ganti placeholder dengan gambar yang sesuai sebelum tugas diserahkan bila dosen meminta ilustrasi.
+
+W8, halaman 2: Aplikasi Photocathode
+Tempat gambar skema image intensifier berbasis photocathode. Catatan: harus ada gambar alur foton menjadi elektron, penguatan pada microchannel plate, dan pembentukan citra pada layar fosfor.
+
+W9, halaman 2: Aplikasi Photomultiplier Tube
+Tempat gambar detektor scintillation berbasis PMT. Catatan: harus ada gambar kristal scintillator, photocathode, susunan dynode, anoda, dan arah penguatan elektron.
+
+W9, halaman 4: Aplikasi Solar Cell
+Tempat gambar sistem PLTS atap. Catatan: harus ada gambar panel surya, pengendali pengisian, baterai, inverter, dan aliran energi menuju beban rumah tangga.
+
+W9, halaman 6: Aplikasi PIN Photodiode
+Tempat gambar penerima serat optik berbasis PIN photodiode. Catatan: harus ada gambar serat masuk, struktur lapisan p, intrinsik, dan n, serta rangkaian penguat penerima.
+
+W9, halaman 8: Aplikasi Avalanche Photodiode
+Tempat gambar sistem LIDAR berbasis APD. Catatan: harus ada gambar pulsa laser menuju objek, cahaya pantul yang lemah, detektor APD, dan pengolahan waktu tempuh menjadi jarak.
+
+W13, halaman 5: Rangkuman Artikel: Evaluasi dan Potensi Sistem
+Tempat gambar sistem deteksi gas multispektral. Catatan: harus ada gambar sumber gas, kamera termal dengan enam filter bandpass, sensor lingkungan, dan tahap klasifikasi CNN.

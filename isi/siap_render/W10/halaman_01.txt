@@ -1,0 +1,7 @@
+[CENTER] Step Index Multimode Optical Fiber
+
+[JUSTIFY] Step index multimode optical fiber merupakan jenis serat optik paling dasar yang memiliki inti dengan indeks bias seragam. Karena diameter intinya relatif besar, serat ini memungkinkan berbagai mode cahaya untuk merambat secara bersamaan. Namun, struktur ini menyebabkan dispersi modal yang signifikan, di mana jalur cahaya yang berbeda menempuh jarak tempuh yang tidak sama, sehingga membatasi lebar pita frekuensi dan jarak transmisi.
+
+[JUSTIFY] Karakteristik fisik serat ini memudahkan proses penyambungan dan pemasangan konektor, sehingga biaya instalasi menjadi lebih efisien untuk aplikasi jarak pendek. Karena intinya yang besar, kopling cahaya dari sumber seperti LED menjadi sangat mudah dilakukan. Meskipun dispersi modal membatasi kecepatan data yang tinggi, serat ini masih sering digunakan dalam jaringan lokal, transmisi data dalam gedung, dan aplikasi industri yang tidak memerlukan kecepatan transmisi ultra-tinggi namun tetap menginginkan kemudahan integrasi.
+
+[JUSTIFY] Dalam pengembangannya, keterbatasan transmisi data pada serat ini memicu kebutuhan untuk optimasi lebih lanjut.

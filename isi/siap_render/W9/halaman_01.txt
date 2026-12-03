@@ -1,0 +1,7 @@
+[CENTER] Photomultiplier Tube (PMT)
+
+[JUSTIFY] Photomultiplier Tube (PMT) adalah detektor sangat sensitif yang menggunakan photocathode dan serangkaian dynode dalam tabung vakum. Elektron dari katoda dipercepat ke dynode, lalu setiap tumbukan menghasilkan elektron sekunder sehingga terbentuk kaskade penguatan hingga jutaan kali.
+
+[JUSTIFY] Keunggulan utama PMT terletak pada penguatan internalnya yang sangat besar dan rasio signal-to-noise yang sangat baik, sehingga memungkinkan deteksi cahaya yang sangat lemah dengan waktu respons yang sangat cepat (skala nanodetik). Karena linearitasnya yang tinggi, PMT sangat ideal untuk aplikasi di mana intensitas cahaya bervariasi luas. Namun, perangkat ini memerlukan catu daya tegangan tinggi yang stabil dan bersifat sensitif terhadap medan magnet eksternal, sehingga memerlukan perisai magnetik untuk menjaga akurasi operasionalnya dalam lingkungan industri yang padat.
+
+[JUSTIFY] Dalam perkembangan teknologinya, PMT telah menjadi standar dalam berbagai instrumen pengukuran analitik dan riset ilmiah dasar.

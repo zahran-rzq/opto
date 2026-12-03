@@ -1,0 +1,7 @@
+[CENTER] Graded Index Multimode Optical Fiber
+
+[JUSTIFY] Graded index multimode optical fiber memiliki indeks bias tertinggi di pusat inti dan menurun menuju selubung. Profil ini membuat mode pada lintasan luar bergerak lebih cepat daripada mode di pusat sehingga waktu tempuhnya menjadi hampir sama dan dispersi modal berkurang.
+
+[JUSTIFY] Peningkatan performa dalam hal dispersi membuat serat tipe ini lebih unggul dibandingkan serat multimode step index tradisional dalam aplikasi jaringan data kecepatan tinggi.
+
+[JUSTIFY] Implementasi serat graded index saat ini sering ditemukan dalam standar serat optik multimode modern seperti OM3 atau OM4 yang dioptimalkan untuk transmisi sinyal laser. Penggunaan laser dioda dalam kombinasi dengan serat graded index memungkinkan tercapainya kecepatan transmisi data hingga skala puluhan gigabit per detik dalam pusat data. Dengan keseimbangan antara kemudahan instalasi, biaya yang kompetitif, dan kapabilitas transmisi yang andal, serat ini terus menjadi komponen kunci dalam menghubungkan infrastruktur IT di lingkungan korporasi maupun pusat data.

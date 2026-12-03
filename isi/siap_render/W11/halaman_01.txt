@@ -1,0 +1,7 @@
+[CENTER] Optical Time-Domain Reflectometer (OTDR)
+
+[JUSTIFY] Optical Time-Domain Reflectometer (OTDR) mengirimkan pulsa cahaya ke serat lalu mengukur hamburan Rayleigh dan pantulan Fresnel yang kembali. Waktu tempuh menunjukkan lokasi gangguan, sedangkan intensitasnya membantu menilai kehilangan pada sambungan, retakan, atau titik putus. Pengukuran dapat dilakukan dari satu ujung serat tanpa memutus seluruh jalur.
+
+[JUSTIFY] Kemampuan OTDR untuk memberikan gambaran visual dari kondisi serat optik menjadikannya alat utama bagi teknisi lapangan untuk melakukan pemecahan masalah dengan cepat. Hasil pemindaian yang ditampilkan dalam bentuk grafik reflektansi terhadap jarak memudahkan teknisi dalam mengidentifikasi masalah, sehingga waktu perbaikan dapat diminimalisir secara signifikan.
+
+[JUSTIFY] Dalam implementasi jaringan modern yang kompleks, OTDR telah berevolusi menjadi instrumen digital yang sangat presisi dengan resolusi tinggi. Perangkat modern mampu membedakan peristiwa reflektif yang berdekatan dengan sangat detail, bahkan pada jaringan Passive Optical Network (PON) yang memiliki banyak percabangan.

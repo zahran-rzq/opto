@@ -1,0 +1,7 @@
+[CENTER] Vacuum Photodiode dan Photocathode
+
+[JUSTIFY] Vacuum photodiode adalah detektor berbasis efek fotolistrik yang memiliki photocathode dan anoda di dalam tabung vakum. Foton yang mengenai katoda melepaskan elektron, kemudian beda potensial menariknya ke anoda sehingga timbul arus listrik yang sebanding dengan intensitas cahaya. Susunan elektroda tersebut menghasilkan respons yang cepat dan linear.
+
+[JUSTIFY] Karena menggunakan ruang hampa, vacuum photodiode memiliki kecepatan respons yang sangat tinggi, sering kali mencapai skala nanodetik atau bahkan pikodetik. Hal ini menjadikannya detektor ideal untuk mendeteksi pulsa cahaya yang sangat singkat dan cepat. Selain itu, perangkat ini tidak memiliki dark current (arus bocor) yang signifikan seperti pada detektor semikonduktor, sehingga memberikan rasio signal-to-noise yang sangat baik terutama untuk mendeteksi tingkat cahaya yang sangat rendah atau emisi foton tunggal.
+
+[JUSTIFY] Dalam implementasi modern, prinsip vacuum photodiode telah dikembangkan menjadi perangkat yang lebih canggih seperti photomultiplier tube (PMT).

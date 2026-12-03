@@ -1,0 +1,35 @@
+[CENTER] Time Division Multiplexing (TDM)
+
+[JUSTIFY] Time Division Multiplexing (TDM) mengirimkan beberapa aliran data melalui satu kanal dengan memberikan time slot yang berbeda secara bergantian. Penerima menggunakan sinkronisasi waktu untuk mengenali slot setiap pengguna dan memisahkan kembali datanya secara akurat.
+
+[JUSTIFY] Keunggulan utama TDM terletak pada kesederhanaannya dalam mengintegrasikan berbagai jenis data digital ke dalam satu alur komunikasi. Oleh karena itu, dalam infrastruktur jaringan optik modern, TDM sering dikombinasikan dengan teknik lainnya untuk memaksimalkan kapasitas total kanal transmisi.
+
+[JUSTIFY] Dalam implementasi praktis, TDM telah menjadi fondasi bagi standar jaringan sinkron seperti SONET (Synchronous Optical Networking) dan SDH (Synchronous Digital Hierarchy). Meskipun teknologi multiplexing berbasis panjang gelombang kini mendominasi transmisi jarak jauh, teknik TDM tetap relevan dan digunakan secara luas dalam jaringan akses lokal dan perangkat keras komunikasi data di tingkat pengguna akhir.
+[CENTER] Wavelength Division Multiplexing (WDM)
+
+[JUSTIFY] Wavelength Division Multiplexing (WDM) adalah teknologi transmisi yang menggabungkan banyak sinyal optik pada berbagai panjang gelombang (warna cahaya) ke dalam satu serat optik tunggal. Dengan menetapkan setiap kanal data ke panjang gelombang yang unik, kapasitas transmisi serat optik dapat ditingkatkan berkali-kali lipat tanpa perlu memasang kabel tambahan.
+
+[JUSTIFY] Keberhasilan WDM didukung oleh kemajuan dalam komponen fotonik presisi seperti filter interferensi tipis, arrayed waveguide gratings (AWG), dan penguat optik berbasis serat (EDFA). Fleksibilitas ini memungkinkan operator jaringan untuk meningkatkan kapasitas bandwidth secara modular sesuai dengan permintaan trafik data yang terus melonjak di pusat data dan jaringan telekomunikasi antar kota.
+
+[JUSTIFY] Implementasi WDM telah mengubah lanskap ekonomi komunikasi dunia dengan menurunkan biaya per bit transmisi secara drastis. Dengan adanya WDM, transmisi data terabit per detik melalui serat optik menjadi kenyataan yang mendukung pertumbuhan layanan internet, cloud computing, dan video streaming global.
+[CENTER] Terrestrial Lightwave System
+
+[JUSTIFY] Terrestrial Lightwave System adalah jaringan komunikasi optik yang dibangun di daratan, menghubungkan kota-kota, wilayah industri, dan pusat data melalui infrastruktur serat optik yang tertanam di bawah tanah atau dipasang di sepanjang tiang listrik. Sistem ini dirancang untuk mengatasi tantangan geografis seperti pegunungan, sungai, dan kepadatan area perkotaan.
+
+[JUSTIFY] Keandalan sistem terestrial sangat bergantung pada manajemen aset fisik dan perlindungan kabel dari gangguan luar, seperti aktivitas konstruksi atau bencana alam. Oleh karena itu, rute kabel sering kali dirancang dengan topologi mesh atau ring yang memiliki jalur redundan. Jika satu rute serat mengalami pemutusan fisik, sistem kendali jaringan dapat secara otomatis mengalihkan lalu lintas data ke jalur lain dalam hitungan milidetik, sehingga layanan tetap terjaga bagi pengguna akhir tanpa gangguan yang berarti.
+
+[JUSTIFY] Seiring dengan meningkatnya permintaan akan konektivitas berkecepatan tinggi, sistem terestrial kini dioptimalkan dengan teknologi Dark Fiber dan penyebaran DWDM skala besar.
+[CENTER] Undersea Lightwave System
+
+[JUSTIFY] Undersea Lightwave System, atau sistem kabel bawah laut, adalah tulang punggung komunikasi dunia yang memungkinkan transfer data lintas benua melalui jaringan kabel serat optik yang terbentang di dasar samudra.
+
+[JUSTIFY] Pembangunan sistem bawah laut memerlukan perencanaan teknis yang luar biasa, mulai dari pemetaan rute dasar laut hingga penggunaan kapal khusus untuk penanaman kabel. Daya listrik untuk repeater ini dikirim dari stasiun pendaratan di daratan melalui konduktor tembaga yang terintegrasi di dalam struktur kabel, memastikan sistem dapat beroperasi tanpa intervensi manusia di tengah samudra yang dalam.
+
+[JUSTIFY] Sistem kabel bawah laut memfasilitasi hampir seluruh lalu lintas internet global, mencakup pertukaran data finansial, komunikasi suara, dan konten streaming antar benua. Keberadaan jaringan bawah laut yang kuat dan stabil adalah elemen strategis bagi kedaulatan digital dan stabilitas ekonomi global, menghubungkan ekonomi dunia dalam satu jaringan yang saling terintegrasi secara real-time.
+[CENTER] Free-Space Optical Communication
+
+[JUSTIFY] Free-Space Optical Communication (FSOC) adalah teknologi transmisi data yang mengirimkan informasi melalui ruang bebas - seperti udara, vakum, atau atmosfer - menggunakan sinar laser sebagai pembawa sinyal, tanpa memerlukan media fisik seperti serat optik. FSOC sering diaplikasikan dalam skenario di mana penyebaran kabel tidak memungkinkan, tidak ekonomis, atau memerlukan koneksi darurat yang dapat dibangun dengan sangat cepat.
+
+[JUSTIFY] Tantangan utama dari FSOC adalah gangguan atmosfer seperti kabut, hujan, debu, atau turbulensi udara yang dapat menyebabkan hamburan dan atenuasi pada sinar laser, sehingga kualitas sinyal dapat menurun secara drastis dalam kondisi cuaca buruk.
+
+[JUSTIFY] Meskipun tantangannya berat, FSOC menawarkan keunggulan yang tidak tertandingi dalam hal kecepatan instalasi, mobilitas, dan keamanan karena sifat sinar laser yang sangat terarah (narrow beam). Dengan kemajuan dalam teknologi deteksi photon-counting dan sistem adaptif optik, FSOC diprediksi akan menjadi pelengkap vital bagi infrastruktur telekomunikasi masa depan.

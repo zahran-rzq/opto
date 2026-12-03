@@ -1,0 +1,7 @@
+[CENTER] Gas Laser
+
+[JUSTIFY] Gas laser menggunakan gas atau campuran gas sebagai medium penguat untuk menghasilkan berkas cahaya laser melalui pelepasan listrik dalam tabung gas. Dalam prosesnya, elektron dari arus listrik bertumbukan dengan atom gas, mengeksitasinya ke tingkat energi yang lebih tinggi sehingga tercipta populasi terbalik, yang kemudian memicu emisi foton saat elektron kembali ke keadaan dasar.
+
+[JUSTIFY] Sifat utama dari laser gas adalah kualitas berkas yang sangat baik, dengan divergensi yang rendah dan stabilitas frekuensi yang tinggi.
+
+[JUSTIFY] Meskipun ukurannya seringkali lebih besar dibandingkan solid state laser karena kebutuhan akan tabung gas dan sistem pendingin, laser gas tetap relevan dalam berbagai aplikasi karena efisiensi biaya dan keandalan yang teruji. Laser gas juga sering digunakan dalam instrumen pengukuran presisi, pemindai barcode, dan sebagai sumber cahaya dalam eksperimen fisika dasar yang memerlukan kestabilan panjang gelombang jangka panjang. Evolusi teknologi laser gas telah memungkinkan pengembangan sistem laser yang lebih aman, lebih efisien, dan lebih mudah diintegrasikan ke dalam lingkungan industri.

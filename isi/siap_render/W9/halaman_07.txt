@@ -1,0 +1,7 @@
+[CENTER] Avalanche Photodiode (APD)
+
+[JUSTIFY] Avalanche Photodiode (APD) meningkatkan sensitivitas deteksi melalui penguatan internal. Medan listrik tinggi mempercepat elektron hasil penyerapan foton hingga menimbulkan tumbukan berantai yang membebaskan lebih banyak pembawa muatan.
+
+[JUSTIFY] Meskipun memiliki keunggulan sensitivitas, APD memerlukan kontrol suhu yang presisi karena tegangan breakdown-nya sangat bergantung pada suhu lingkungan. Karakteristik ini membuat desain sirkuit untuk APD cenderung lebih kompleks daripada PIN photodiode, namun hasil penguatan sinyal yang diberikan sebanding dengan tantangan teknis tersebut dalam aplikasi yang menuntut performa tinggi.
+
+[JUSTIFY] Dalam implementasi sistem fotonik canggih, APD sering digunakan dalam bidang telekomunikasi jarak jauh dan sistem LIDAR yang membutuhkan deteksi sinyal yang sangat samar di balik derau latar belakang. Efektivitas APD dalam menangkap sinyal foton tingkat rendah menjadikannya komponen vital yang terus dikembangkan untuk mendukung teknologi masa depan seperti deteksi jarak jauh dan komunikasi optik berkecepatan tinggi.

@@ -1,0 +1,7 @@
+[CENTER] Plasma Display
+
+[JUSTIFY] Plasma Display menggunakan lucutan gas neon dan xenon dalam sel kecil untuk menghasilkan radiasi ultraviolet. Radiasi tersebut mengenai fosfor merah, hijau, atau biru lalu diubah menjadi cahaya tampak pada setiap piksel.
+
+[JUSTIFY] Salah satu keunggulan utama dari layar plasma adalah kemampuan untuk menghasilkan kontras yang sangat tinggi dan tingkat warna hitam yang mendalam, karena setiap piksel dapat dimatikan sepenuhnya secara individu. Selain itu, plasma display memiliki sudut pandang yang hampir sempurna, di mana kualitas warna dan kecerahan tidak berubah meskipun dilihat dari samping.
+
+[JUSTIFY] Namun, teknologi plasma kini telah digantikan oleh teknologi LED dan OLED karena beberapa kendala teknis yang signifikan. Layar plasma cenderung mengonsumsi daya yang jauh lebih tinggi, menghasilkan panas yang besar, dan memiliki bobot yang berat karena penggunaan kaca yang tebal untuk menampung gas. Meskipun produksinya telah dihentikan, teknologi plasma tetap menjadi catatan sejarah penting dalam evolusi perangkat tampilan layar datar berkinerja tinggi.

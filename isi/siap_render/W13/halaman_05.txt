@@ -1,0 +1,9 @@
+[CENTER] Rangkuman Artikel: Evaluasi dan Potensi Sistem
+
+[JUSTIFY] Sistem ini menunjukkan bahwa integrasi antara perangkat optik berbiaya rendah dan pemrosesan data cerdas dapat mencapai akurasi deteksi gas yang kompetitif, bahkan untuk campuran gas yang kompleks. Keberhasilan metode ini dalam membedakan berbagai campuran gas dengan akurasi hingga 94 persen menegaskan potensi besar teknologi citra inframerah multispektral dalam aplikasi pemantauan industri dan laboratorium yang aman dan non-kontak.
+
+[JUSTIFY] Kelebihan utama pendekatan ini adalah penggunaan kamera termal berbiaya rendah dan filter pasif tanpa bagian pemindaian yang rumit. Namun, hasil pengukuran tetap dipengaruhi suhu latar, kelembapan, jarak, serta konsentrasi gas.
+
+[JUSTIFY] Pengembangan berikutnya dapat diarahkan pada validasi lapangan, penambahan jenis gas, dan pengujian jangka panjang.
+
+[CENTER] Tempat gambar sistem deteksi gas multispektral. Catatan: harus ada gambar sumber gas, kamera termal dengan enam filter bandpass, sensor lingkungan, dan tahap klasifikasi CNN.

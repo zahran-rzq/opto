@@ -1,0 +1,7 @@
+[CENTER] Free-Space Optical Communication
+
+[JUSTIFY] Free-Space Optical Communication (FSOC) adalah teknologi transmisi data yang mengirimkan informasi melalui ruang bebas - seperti udara, vakum, atau atmosfer - menggunakan sinar laser sebagai pembawa sinyal, tanpa memerlukan media fisik seperti serat optik. FSOC sering diaplikasikan dalam skenario di mana penyebaran kabel tidak memungkinkan, tidak ekonomis, atau memerlukan koneksi darurat yang dapat dibangun dengan sangat cepat.
+
+[JUSTIFY] Tantangan utama dari FSOC adalah gangguan atmosfer seperti kabut, hujan, debu, atau turbulensi udara yang dapat menyebabkan hamburan dan atenuasi pada sinar laser, sehingga kualitas sinyal dapat menurun secara drastis dalam kondisi cuaca buruk.
+
+[JUSTIFY] Meskipun tantangannya berat, FSOC menawarkan keunggulan yang tidak tertandingi dalam hal kecepatan instalasi, mobilitas, dan keamanan karena sifat sinar laser yang sangat terarah (narrow beam). Dengan kemajuan dalam teknologi deteksi photon-counting dan sistem adaptif optik, FSOC diprediksi akan menjadi pelengkap vital bagi infrastruktur telekomunikasi masa depan.

@@ -1,0 +1,9 @@
+[CENTER] Aplikasi Solar Cell
+
+[JUSTIFY] Aplikasi PLTS atap memanfaatkan deretan panel surya yang dipasang di atas bangunan untuk menangkap energi matahari sepanjang hari.
+
+[JUSTIFY] Sistem ini sangat efisien untuk mengurangi ketergantungan pada listrik berbasis fosil dan memangkas biaya tagihan energi bulanan bagi konsumen. Dengan manajemen energi yang tepat, sistem ini tidak hanya memberikan kemandirian energi bagi pengguna, tetapi juga berkontribusi dalam menjaga stabilitas pasokan listrik di tingkat lokal.
+
+[JUSTIFY] Pada daerah terpencil, sel surya dapat bekerja bersama baterai untuk menyalakan pompa air, stasiun komunikasi, lampu jalan, dan pendingin vaksin. Sistem mandiri ini mengurangi kebutuhan bahan bakar, tetapi ukuran panel dan penyimpanan energi harus disesuaikan dengan beban serta kondisi cuaca. Pemantauan berkala membantu menjaga produksi energi tetap optimal.
+
+[CENTER] Tempat gambar sistem PLTS atap. Catatan: harus ada gambar panel surya, pengendali pengisian, baterai, inverter, dan aliran energi menuju beban rumah tangga.

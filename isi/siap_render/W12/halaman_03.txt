@@ -1,0 +1,7 @@
+[CENTER] Terrestrial Lightwave System
+
+[JUSTIFY] Terrestrial Lightwave System adalah jaringan komunikasi optik yang dibangun di daratan, menghubungkan kota-kota, wilayah industri, dan pusat data melalui infrastruktur serat optik yang tertanam di bawah tanah atau dipasang di sepanjang tiang listrik. Sistem ini dirancang untuk mengatasi tantangan geografis seperti pegunungan, sungai, dan kepadatan area perkotaan.
+
+[JUSTIFY] Keandalan sistem terestrial sangat bergantung pada manajemen aset fisik dan perlindungan kabel dari gangguan luar, seperti aktivitas konstruksi atau bencana alam. Oleh karena itu, rute kabel sering kali dirancang dengan topologi mesh atau ring yang memiliki jalur redundan. Jika satu rute serat mengalami pemutusan fisik, sistem kendali jaringan dapat secara otomatis mengalihkan lalu lintas data ke jalur lain dalam hitungan milidetik, sehingga layanan tetap terjaga bagi pengguna akhir tanpa gangguan yang berarti.
+
+[JUSTIFY] Seiring dengan meningkatnya permintaan akan konektivitas berkecepatan tinggi, sistem terestrial kini dioptimalkan dengan teknologi Dark Fiber dan penyebaran DWDM skala besar.

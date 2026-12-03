@@ -1,0 +1,7 @@
+[CENTER] Rangefinder Laser
+
+[JUSTIFY] Rangefinder laser mengukur jarak dengan mengirim pulsa laser ke target dan mendeteksi pantulannya. Dengan prinsip Time of Flight, jarak dihitung dari kecepatan cahaya dikalikan waktu tempuh bolak-balik kemudian dibagi dua.
+
+[JUSTIFY] Perangkat ini sangat diandalkan dalam berbagai aplikasi profesional karena akurasinya yang jauh melampaui metode pengukuran mekanis atau ultrasonik. Dalam bidang konstruksi dan survei pertanahan, rangefinder laser memungkinkan pengukuran jarak, ketinggian, dan luas area yang rumit dilakukan secara instan oleh satu orang. Keunggulan utama perangkat ini adalah kemampuannya menembus kondisi lingkungan yang menantang dan memberikan hasil secara real-time dengan tingkat margin kesalahan yang sangat rendah, yang krusial untuk standar keamanan dan efisiensi proyek teknis.
+
+[JUSTIFY] Selain digunakan dalam alat survei genggam, teknologi rangefinder laser telah diintegrasikan secara luas ke dalam sistem yang lebih kompleks, seperti kamera fotografer untuk fokus otomatis, sistem keamanan, dan teknologi navigasi robotika.

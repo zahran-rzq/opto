@@ -1,0 +1,7 @@
+[CENTER] Charge Coupled Device (CCD)
+
+[JUSTIFY] Charge Coupled Device (CCD) adalah sensor gambar yang mengubah foton menjadi muatan listrik pada setiap piksel. Muatan tersebut disimpan dalam potential well, digeser secara berurutan menuju amplifier, lalu diubah menjadi sinyal tegangan yang merepresentasikan gambar.
+
+[JUSTIFY] Keunggulan utama CCD terletak pada kualitas gambarnya yang luar biasa, dengan tingkat kebisingan yang sangat rendah dan linearitas yang sangat baik dalam menangkap intensitas cahaya.
+
+[JUSTIFY] Meskipun kini teknologi CMOS semakin populer karena efisiensi biaya dan integrasi elektroniknya, CCD tetap memegang peranan penting dalam aplikasi spesifik yang membutuhkan kualitas gambar murni dan performa cahaya rendah yang ekstrem. Dalam dunia astronomi, CCD berpendingin khusus digunakan untuk memotret objek langit yang sangat redup dengan durasi eksposur yang panjang tanpa degradasi sinyal yang signifikan. Ketangguhan dan konsistensi hasil dari teknologi CCD memastikan kehadirannya akan terus berlanjut dalam aplikasi ilmiah dan profesional tingkat lanjut di masa depan.

@@ -1,0 +1,9 @@
+[CENTER] Interferometer dan Aplikasinya
+
+[JUSTIFY] Interferometer membagi cahaya menjadi dua jalur lalu menggabungkannya kembali untuk membentuk pola interferensi. Perubahan panjang lintasan optik menggeser pola tersebut sehingga perpindahan, getaran, atau perubahan indeks bias dapat diukur dengan sangat teliti. Pola terang dan gelap yang terbentuk menjadi dasar pembacaan hasil pengukuran.
+
+[JUSTIFY] Aplikasi interferometer sangat luas dan mencakup bidang-bidang penelitian yang membutuhkan akurasi tingkat sub-mikron atau bahkan sub-atom.
+
+[JUSTIFY] Selain itu, teknik interferometri juga diterapkan dalam spektroskopi inframerah transformasi Fourier (FTIR) untuk mengidentifikasi komposisi kimia material dengan resolusi tinggi.
+
+[JUSTIFY] Dalam praktiknya, kestabilan suhu, getaran, dan keselarasan berkas sangat memengaruhi hasil pengukuran. Kalibrasi yang teliti diperlukan agar perubahan pola interferensi benar-benar berasal dari besaran yang diukur.

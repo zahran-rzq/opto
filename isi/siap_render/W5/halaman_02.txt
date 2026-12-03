@@ -1,0 +1,7 @@
+[CENTER] Laser
+
+[JUSTIFY] Laser (Light Amplification by Stimulated Emission of Radiation) menghasilkan cahaya terarah, monokromatik, dan koheren melalui emisi terstimulasi. Energi pompa menciptakan populasi terbalik pada medium penguat, kemudian foton pemicu menghasilkan foton baru dengan fase dan frekuensi yang identik.
+
+[JUSTIFY] Karakteristik utama laser yang membedakannya dari sumber cahaya biasa adalah sifat koherensinya, di mana gelombang cahaya berosilasi secara sinkron dalam ruang dan waktu. Sifat monokromatiknya, yang berarti laser hanya memancarkan satu panjang gelombang atau warna yang spesifik, memungkinkan penggunaan laser dalam aplikasi yang memerlukan presisi tinggi, seperti spektroskopi, komunikasi data, dan pengukuran jarak jauh.
+
+[JUSTIFY] Aplikasi teknologi laser sangat luas di berbagai sektor, mulai dari pemotongan material logam yang presisi di industri manufaktur hingga prosedur bedah mata yang canggih dalam dunia medis. Dalam bidang telekomunikasi, laser digunakan untuk mengirimkan sinyal data berkecepatan tinggi melalui kabel serat optik di seluruh dunia.

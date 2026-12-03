@@ -1,0 +1,7 @@
+[CENTER] PIN Photodiode
+
+[JUSTIFY] PIN Photodiode adalah jenis detektor cahaya semikonduktor yang memiliki lapisan intrinsik (i) yang diapit di antara lapisan tipe-p dan tipe-n. Ketika cahaya mengenai area intrinsik, pasangan elektron-hole terbentuk dan ditarik oleh medan listrik yang kuat, menciptakan arus foto yang linear terhadap intensitas cahaya yang masuk.
+
+[JUSTIFY] Keunggulan desain PIN photodiode terletak pada keseimbangan antara kecepatan, sensitivitas, dan biaya produksi yang relatif ekonomis. Karakteristik ini membuat PIN photodiode sangat serbaguna, mulai dari penggunaan dalam sensor jarak sederhana hingga detektor dalam sistem komunikasi serat optik berkecepatan tinggi yang memerlukan integritas sinyal yang baik.
+
+[JUSTIFY] Pemanfaatan PIN photodiode secara luas mencakup berbagai bidang yang memerlukan deteksi cahaya yang akurat dan dapat diandalkan dalam jangka panjang. Seiring dengan kemajuan teknologi fotonik, desain PIN photodiode terus dioptimalkan untuk respons spektrum yang lebih luas, termasuk deteksi cahaya inframerah dan ultraviolet untuk kebutuhan spesifik dalam riset maupun komersial.

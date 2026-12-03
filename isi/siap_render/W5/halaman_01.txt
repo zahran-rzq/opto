@@ -1,0 +1,7 @@
+[CENTER] LCD Display
+
+[JUSTIFY] LCD (Liquid Crystal Display) adalah teknologi layar datar yang memanfaatkan sifat optik unik dari molekul kristal cair.
+
+[JUSTIFY] Dalam sebuah layar LCD warna, setiap piksel terdiri dari tiga sub-piksel dengan filter warna merah, hijau, dan biru. Keunggulan ini membuat teknologi LCD sangat populer untuk digunakan pada perangkat mulai dari jam tangan digital hingga televisi layar lebar.
+
+[JUSTIFY] Kelebihan utama teknologi LCD meliputi biaya produksi yang relatif terjangkau, daya tahan yang cukup lama, dan kemampuannya untuk menampilkan gambar statis dengan sangat tajam tanpa masalah burn-in. Namun, LCD juga memiliki beberapa keterbatasan, seperti ketergantungan pada backlight yang membuat warna hitam tidak dapat benar-benar gelap sempurna, serta adanya batasan pada sudut pandang tertentu meskipun kini telah diatasi dengan teknologi In-Plane Switching (IPS). Secara keseluruhan, meskipun teknologi layar OLED mulai menyaingi popularitasnya, LCD tetap menjadi standar industri yang dominan karena keseimbangan performa dan ekonomis yang ditawarkannya.

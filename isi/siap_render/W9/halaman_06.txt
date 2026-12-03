@@ -1,0 +1,9 @@
+[CENTER] Aplikasi PIN Photodiode
+
+[JUSTIFY] PIN photodiode sering digunakan sebagai komponen penerima pada sensor inframerah dalam perangkat remote control elektronik seperti TV atau AC. Detektor ini secara spesifik disetel untuk menangkap pulsa cahaya inframerah yang dikirimkan oleh remote, yang kemudian mengubah sinyal optik tersebut menjadi pulsa listrik untuk diproses oleh mikrokontroler perangkat.
+
+[JUSTIFY] Kecepatan respons yang tinggi dari PIN photodiode sangat penting untuk memastikan perangkat dapat membedakan antara pulsa data yang sangat cepat dan gangguan cahaya sekitar (ambient light).
+
+[JUSTIFY] Dalam komunikasi serat optik, PIN photodiode mengubah pulsa cahaya yang tiba di penerima menjadi arus listrik untuk diperkuat dan dibaca kembali sebagai data. Pemilihan fotodioda perlu disesuaikan dengan panjang gelombang dan laju datanya.
+
+[CENTER] Tempat gambar penerima serat optik berbasis PIN photodiode. Catatan: harus ada gambar serat masuk, struktur lapisan p, intrinsik, dan n, serta rangkaian penguat penerima.

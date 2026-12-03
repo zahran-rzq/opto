@@ -1,0 +1,9 @@
+[CENTER] Aplikasi Photocathode
+
+[JUSTIFY] Aplikasi photocathode bergantung pada kemampuannya mengubah foton menjadi aliran elektron. Pada image intensifier untuk visi malam, elektron dari photocathode diperkuat oleh microchannel plate lalu mengenai layar fosfor untuk membentuk citra yang terang.
+
+[JUSTIFY] Selain teknologi visi malam (night vision), photocathode digunakan dalam Streak Cameras. Hasilnya adalah jejak waktu pada layar yang memungkinkan peneliti untuk melihat evolusi fenomena ultra-cepat, seperti pulsa laser atau reaksi kimia molekuler.
+
+[JUSTIFY] Dalam instrumen ilmiah, photocathode juga dipakai pada detektor foton dan kamera berkecepatan tinggi. Pemilihan material katoda menentukan rentang spektrum yang dapat dideteksi, sedangkan kualitas vakum menjaga emisi elektron tetap stabil selama pengukuran.
+
+[CENTER] Tempat gambar skema image intensifier berbasis photocathode. Catatan: harus ada gambar alur foton menjadi elektron, penguatan pada microchannel plate, dan pembentukan citra pada layar fosfor.

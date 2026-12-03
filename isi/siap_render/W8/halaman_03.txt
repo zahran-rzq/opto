@@ -1,0 +1,9 @@
+[CENTER] UV Tron
+
+[JUSTIFY] UV Tron adalah sensor nyala api yang menggunakan pelepasan gas untuk mendeteksi radiasi ultraviolet. Radiasi UV sekitar 185 hingga 260 nm melepaskan elektron dari katoda dan memicu ionisasi gas sehingga dihasilkan pulsa arus listrik.
+
+[JUSTIFY] Kelebihan utama UV Tron adalah sifatnya yang solar-blind, artinya sensor ini tidak merespons cahaya tampak atau radiasi inframerah dari matahari atau lampu ruangan. Hal ini membuat UV Tron sangat andal dalam mendeteksi nyala api di lingkungan yang terang tanpa takut terjadi alarm palsu (false alarm).
+
+[JUSTIFY] Aplikasi UV Tron sangat krusial dalam sistem pemantauan pembakaran pada boiler industri besar, turbin gas, dan sistem pemanas pabrik.
+
+[JUSTIFY] Dalam perancangan sistem, posisi sensor harus mengarah ke area nyala tanpa terhalang debu atau uap. Pengujian berkala juga diperlukan untuk memastikan rangkaian penghitung pulsa dan alarm bekerja dengan baik.
